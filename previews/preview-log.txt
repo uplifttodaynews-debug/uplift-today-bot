@@ -5,32 +5,25 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[main] approved order: ['घर से काम ने बढ़ाई नज़दीकियां', 'घूमने वाली सीट से आसान सफ़र', 'बच्चों ने घटाया प्लास्टिक कचरा']
-[main] lead expanded 38 -> 310 words
-[main] story 1: shortened 323 -> 38 words
-[main] title (about the lead story): घर से काम ने बढ़ाई सहकर्मियों में नज़दीकियां
-[main] 3 stories passed. Sources: Good Good Good (from The Conversation), Reasons to be Cheerful, The Better India : Latest Posts
+[verify] story 0 flagged: The narration adds unsupported claims, including that the founders worked abroad for two decades, that the team is modifying more vehicles in the coming days, and that thousands of families are receiving new freedom.
+[main] 1 stories flagged - asking the writer to fix them...
+[verify] story 0 flagged: The source text cuts off at 'income from cons', so the claim that they used income from consulting ('कंसल्टिंग की कमाई') is not fully stated in the provided lead.
+[main] approved order: ['वर्क फ्रॉम होम से बढ़ी नज़दीकी', 'छात्रों ने घटाया प्लास्टिक का इस्तेमाल']
+[main] lead expanded 47 -> 341 words
+[main] story 1: shortened 69 -> 41 words
+[main] title (about the lead story): वर्क फ्रॉम होम से सहकर्मियों में बढ़ा आपसी जुड़ाव
+[main] 2 stories passed. Sources: Good Good Good (from The Conversation), Reasons to be Cheerful
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] second try with broader searches: ['Home office', 'Boston College', 'Remote workspace', 'Laptop on desk']
-[main] story0: no good video clip, using photos
-[stock] 'Work from Home Brought People ': best scores [7.0, 7.0, 7.0] (need 8)
-[stock] 'Work from Home Brought People ': 24 candidates, 0 matched
-[stock] second try with broader searches: ['home office', 'Boston College', 'remote workspace', 'laptop desk']
-[stock] 'Work from Home Brought People ': best scores [7.0, 7.0, 6.0] (need 6)
-[stock] 'Work from Home Brought People ': 24 candidates, 4 matched
+[stock] 'Closeness increased due to wor': best scores [8.0, 8.0, 8.0] (need 8)
+[stock] 'Closeness increased due to wor': 18 candidates, 3 matched
+[stock] 'Closeness increased due to wor': best scores [8.0, 8.0, 7.0] (need 8)
+[stock] 'Closeness increased due to wor': 24 candidates, 1 matched
+[main] story0: 3 video clip(s)
 [main] story1: 4 AI illustration(s) added (no good stock footage)
-[stock] second try with broader searches: ['plastic waste', 'Singapore', 'school canteen', 'reusable lunch box']
-[main] story2: no good video clip, using photos
-[stock] 'Children Reduced Plastic Waste': best scores [6.0, 5.0, 4.0] (need 8)
-[stock] 'Children Reduced Plastic Waste': 24 candidates, 0 matched
-[stock] second try with broader searches: ['reusable lunch box', 'plastic waste', 'Singapore', 'school cafeteria']
-[stock] 'Children Reduced Plastic Waste': best scores [6.0, 4.0, 3.0] (need 6)
-[stock] 'Children Reduced Plastic Waste': 24 candidates, 1 matched
-[main] story2: 3 AI illustration(s) added (no good stock footage)
-[main] 8 stock photos used
-[main] hook ready (8.7 s): नए अध्ययन के अनुसार घर से काम करने से सहकर्मी आपस में करीब आ सकते हैं और कार्यस्थल पर खुलापन बढ़ सकता है। जानिए पूरी ख़बर।
-[main] video ready, 157 seconds
-[music] mixed in piano_glow.mp3
+[main] 7 stock photos used
+[main] hook ready (7.9 s): क्या घर से काम करने से टीम के सदस्य करीब आ सकते हैं? अध्ययन के अनुसार, इससे आपसी खुलापन बढ़ सकता है। जानिए पूरी ख़बर।
+[main] video ready, 150 seconds
+[music] mixed in piano_hope.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
