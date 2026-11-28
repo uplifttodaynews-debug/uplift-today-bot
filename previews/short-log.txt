@@ -1,6 +1,5 @@
-[news] fuller text fetched for: Remote work brought colleagues closer, a study of  (3800 characters)
-[short] voice 25.5 s
-[short] script: क्या आप जानते हैं, वर्क फ्रॉम होम ने कलीग्स को दूर करने के बजाय और भी करीब ला दिया है? एक नई रिसर्च स्टडी में यह सरप्राइजिंग रिजल्ट सामने आया है। जब लोग वीडियो कॉल पर मिले, तो बच्चों और फैमिली की बातें शेयर करने से टीम में ट्रस्ट बढ़ गया। ऑफिस के मुकाबले अब लोग अपने कलीग्स से ज्यादा ओपन हैं और बेझिझक हेल्प मांगते हैं। घर से काम करने से आपसी रिश्ते और भी मजबूत हुए हैं। पूरी ख़बर हमारे चैनल पर देखें।
-[short] english subtitles: Did you know that working from home has brought colleagues closer instead of drifting them apart? A new research study has revealed this surprising finding. On video calls, sharing about kids and family built greater trust within teams. Compared to the office, people are now more open with their colleagues and hesitate less to ask for help. Working from home has actually strengthened relationships. Watch the full story on our channel.
-[music] mixed in piano_sunrise.mp3
-[short] ready: 25 s - nothing uploaded
+[short] voice 26.6 s
+[short] script: क्या आप जानते हैं कि स्कूल में फोन बंद रखने से बच्चों के टेस्ट स्कोर्स बढ़ रहे हैं? हार्वर्ड रिसर्चर्स की एक नई स्टडी में तैंतीस लाख स्टूडेंट्स का डेटा देखा गया। रिज़ल्ट्स बताते हैं कि पूरे स्कूल टाइम फोन पाउच में लॉक रखने से मैथ्स और रीडिंग में बढ़िया इम्प्रूवमेंट हुआ। यह प्रोग्रेस ऐसी है जैसे बच्चों को हर साल एक से दो हफ्ते एक्स्ट्रा स्कूलिंग मिली हो! दूसरे साल में रीडिंग स्कोर्स और भी ज्यादा बेहतर हुए। पूरी ख़बर हमारे चैनल पर देखें।
+[short] english subtitles: Did you know that keeping phones away in school is boosting kids' test scores? A new study by Harvard researchers analyzed data from 3.3 million students. The results show that locking phones in pouches throughout the school day significantly improved math and reading scores. This progress is equivalent to students getting one to two extra weeks of schooling each year! In the second year, reading scores improved even more. Watch the full story on our channel.
+[music] mixed in piano_bright.mp3
+[short] ready: 27 s - nothing uploaded
