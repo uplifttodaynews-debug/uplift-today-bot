@@ -1,5 +1,35 @@
-[short] voice 26.6 s
-[short] script: क्या आप जानते हैं कि स्कूल में फोन बंद रखने से बच्चों के टेस्ट स्कोर्स बढ़ रहे हैं? हार्वर्ड रिसर्चर्स की एक नई स्टडी में तैंतीस लाख स्टूडेंट्स का डेटा देखा गया। रिज़ल्ट्स बताते हैं कि पूरे स्कूल टाइम फोन पाउच में लॉक रखने से मैथ्स और रीडिंग में बढ़िया इम्प्रूवमेंट हुआ। यह प्रोग्रेस ऐसी है जैसे बच्चों को हर साल एक से दो हफ्ते एक्स्ट्रा स्कूलिंग मिली हो! दूसरे साल में रीडिंग स्कोर्स और भी ज्यादा बेहतर हुए। पूरी ख़बर हमारे चैनल पर देखें।
-[short] english subtitles: Did you know that keeping phones away in school is boosting kids' test scores? A new study by Harvard researchers analyzed data from 3.3 million students. The results show that locking phones in pouches throughout the school day significantly improved math and reading scores. This progress is equivalent to students getting one to two extra weeks of schooling each year! In the second year, reading scores improved even more. Watch the full story on our channel.
+[news] fuller text fetched for: An IAS officer and village panchayats revive the S (3800 characters)
+[news] fuller text fetched for: R Siva, 72, has helped about 2,800 people affected (3800 characters)
+[main] using the 3 stories YOU approved, in your order
+[main] 3 candidate stories
+[writer] 3 leads after the family-safe filter
+[main] AI wrote 3 stories; fact-checking them...
+[verify] story 0 flagged: The narration exaggerates the crowd size by stating over 1,500 people gathered, whereas the source says between 1,000 and 1,500 people attended.
+[main] 1 stories flagged - asking the writer to fix them...
+[main] approved order: ['स्कूलों में फोन बैन के फायदे', 'ग्रामीणों ने ज़िंदा की सूखी नदी', 'कुष्ठ रोग पीड़ितों के सच्चे मददगार']
+[main] lead expanded 41 -> 321 words
+[main] story 1: shortened 153 -> 41 words
+[main] story 2: shortened 66 -> 50 words
+[main] title (about the lead story): स्कूलों में फोन बैन से बच्चों की पढ़ाई में सुधार
+[main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
+[main] English captions ready
+[main] 269 earlier pictures/clips will not be reused
+[stock] 'Benefits of phone bans in scho': best scores [8.0, 8.0, 4.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 18 candidates, 2 matched
+[stock] 'Benefits of phone bans in scho': best scores [7.0, 6.0, 6.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 24 candidates, 0 matched
+[stock] second try with broader searches: ['smartphone pouch', 'smartphone', 'empty classroom', 'school hallway']
+[stock] 'Benefits of phone bans in scho': best scores [7.0, 6.0, 6.0] (need 6)
+[stock] 'Benefits of phone bans in scho': 24 candidates, 2 matched
+[main] story0: 2 video clip(s)
+[stock] 'Villagers revived a dried-up r': best scores [7.0, 6.0, 6.0] (need 8)
+[stock] 'Villagers revived a dried-up r': 24 candidates, 0 matched
+[stock] second try with broader searches: ['flowing river', 'Narsinghpur India', 'rural riverbank', 'riverfront landscape']
+[stock] 'Villagers revived a dried-up r': best scores [8.0, 7.0, 7.0] (need 6)
+[stock] 'Villagers revived a dried-up r': 24 candidates, 4 matched
+[main] story2: 4 AI illustration(s) added (no good stock footage)
+[main] 11 stock photos used
+[main] hook ready (9.2 s): स्कूलों में सख्त फोन प्रतिबंध से अंकों में मामूली सुधार जुड़ा हो सकता है, जो एक या दो अतिरिक्त हफ्ते स्कूल जाने जैसा है। जानिए पूरी ख़बर।
+[main] video ready, 160 seconds
 [music] mixed in piano_bright.mp3
 [short] ready: 27 s - nothing uploaded
