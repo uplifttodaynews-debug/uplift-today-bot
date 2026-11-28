@@ -5,38 +5,34 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[verify] story 0 flagged: The narration adds editorial remarks and unsupported future claims not found in the source text ('यह तकनीकी प्रयास साबित करता है कि सच्ची सेवा से जीवन बदल सकता है। आने वाले समय में वे और भी कई परिवारों की मदद करना चाहते हैं।').
-[main] 1 stories flagged - asking the writer to fix them...
-[main] approved order: ['रिमोट वर्क से बढ़े आपसी रिश्ते', 'दिव्यांगों के लिए अनोखी कार सीट', 'छात्रों ने घटाया प्लास्टिक का कचरा']
-[main] lead expanded 38 -> 302 words
-[main] story 1: shortened 142 -> 39 words
-[main] title (about the lead story): रिमोट वर्क से मजबूत हुए सहकर्मियों के रिश्ते
+[main] approved order: ['वर्क फ्रॉम होम से बढ़ी नजदीकी', 'दिव्यांगों के लिए बनी खास सीट', 'छात्रों ने रोका प्लास्टिक कचरा']
+[main] lead expanded 58 -> 323 words
+[main] story 1: shortened 331 -> 39 words
+[main] title (about the lead story): वर्क फ्रॉम होम से सहकर्मियों में बढ़ी नजदीकी
 [main] 3 stories passed. Sources: Good Good Good (from The Conversation), Reasons to be Cheerful, The Better India : Latest Posts
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Remote work strengthens mutual': best scores [8.0, 7.0, 7.0] (need 8)
-[stock] 'Remote work strengthens mutual': 18 candidates, 1 matched
-[stock] 'Remote work strengthens mutual': best scores [7.0, 7.0, 7.0] (need 8)
-[stock] 'Remote work strengthens mutual': 24 candidates, 0 matched
-[stock] second try with broader searches: ['Home office desk', 'Boston College', 'Empty office interior', 'Laptop workspace']
-[stock] 'Remote work strengthens mutual': best scores [7.0, 7.0, 6.0] (need 6)
-[stock] 'Remote work strengthens mutual': 24 candidates, 2 matched
-[main] story0: 1 video clip(s)
+[stock] 'Closeness increases with work ': best scores [7.0, 5.0, 4.0] (need 8)
+[stock] 'Closeness increases with work ': 18 candidates, 0 matched
+[stock] second try with broader searches: ['Home office', 'Boston Massachusetts', 'Laptop desk setup', 'Empty workspace']
+[stock] 'Closeness increases with work ': best scores [7.0, 6.0, 4.0] (need 6)
+[stock] 'Closeness increases with work ': 18 candidates, 2 matched
+[stock] 'Closeness increases with work ': best scores [9.0, 9.0, 6.0] (need 8)
+[stock] 'Closeness increases with work ': 24 candidates, 2 matched
+[main] story0: 2 video clip(s)
 [main] story1: 4 AI illustration(s) added (no good stock footage)
-[stock] 'Students reduce plastic waste': best scores [6.0, 4.0, 4.0] (need 8)
-[stock] 'Students reduce plastic waste': 18 candidates, 0 matched
-[stock] second try with broader searches: ['reusable lunch box', 'plastic waste', 'Singapore', 'empty classroom']
-[stock] 'Students reduce plastic waste': best scores [8.0, 5.0, 4.0] (need 6)
-[stock] 'Students reduce plastic waste': 18 candidates, 1 matched
-[stock] 'Students reduce plastic waste': best scores [6.0, 6.0, 5.0] (need 8)
-[stock] 'Students reduce plastic waste': 24 candidates, 0 matched
-[stock] second try with broader searches: ['plastic waste', 'reusable lunchbox', 'Singapore', 'empty classroom']
-[stock] 'Students reduce plastic waste': best scores [6.0, 6.0, 6.0] (need 6)
-[stock] 'Students reduce plastic waste': 24 candidates, 2 matched
+[stock] 'Students stopped plastic waste': best scores [8.0, 4.0, 3.0] (need 8)
+[stock] 'Students stopped plastic waste': 18 candidates, 1 matched
+[stock] 'Students stopped plastic waste': best scores [5.0, 3.0, 2.0] (need 8)
+[stock] 'Students stopped plastic waste': 24 candidates, 0 matched
+[stock] second try with broader searches: ['plastic waste', 'recycling bins', 'empty classroom', 'clean beach']
+[stock] 'Students stopped plastic waste': best scores [5.0, 4.0, 3.0] (need 6)
+[stock] 'Students stopped plastic waste': 24 candidates, 0 matched
 [main] story2: 1 video clip(s)
-[main] 9 stock photos used
-[main] hook ready (9.4 s): घर से काम करना सहकर्मियों को करीब ला सकता है। नए अध्ययन के अनुसार रिमोट काम संबंध सुधारने से जुड़ा हो सकता है। जानिए पूरी ख़बर।
-[main] video ready, 155 seconds
-[music] mixed in piano_sunrise.mp3
+[main] story2: 3 AI illustration(s) added (no good stock footage)
+[main] 8 stock photos used
+[main] hook ready (8.9 s): घर से काम करने से सहकर्मी एक दूसरे के ज्यादा करीब आ सकते हैं और कार्यस्थल पर मनोवैज्ञानिक सुरक्षा बेहतर हो सकती है। जानिए पूरी ख़बर।
+[main] video ready, 157 seconds
+[music] mixed in piano_bright.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
