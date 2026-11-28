@@ -1,1 +1,1 @@
-prepare for review date=2026-10-22 forceai=1 voice hook v9
+prepare for review date=2026-11-28 forceai=2 voice hook v1
