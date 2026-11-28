@@ -1,154 +1,116 @@
 [
  {
   "n": 1,
-  "headline_hi": "नन्हे अदनान को मिली नई ज़िंदगी",
-  "headline_en": "Little Adnan gets a new life",
-  "summary_en": "Very relieving news has come from a hospital in Dubai. Here, little Adnan had been undergoing a unique treatment since birth. He was suffering severe seizures every thirteen minutes. He had seizures about one hundred and ten times every day. Doctors decided to try a new experimental treatment. Adnan was given this new medicine. As soon as the medicine was given, his seizures stopped completely. This relief continued throughout the day, the whole week, and for weeks to come. The hospital team is extremely happy with this wonderful result. This discovery has become a new ray of hope for many critically ill children. Adnan's family is now breathing a sigh of relief.",
+  "headline_hi": "नई थेरेपी से मिली नई ज़िंदगी",
+  "headline_en": "New Therapy Brings New Life",
+  "summary_en": "Very big and relieving news has come from the world of medical science. Doctors at Mayo Clinic have found an effective treatment for a rare disease. This disease is called Stiff Person Syndrome. In this, the patient's muscles become very stiff. It had become difficult for patients to walk and perform daily tasks. Famous singer Celine Dion is also battling this disease. Now, doctors have used CAR-T cell therapy, which is used for cancer treatment. According to a report published in JAMA Neurology, this trial was very successful. Dr. Anastasia Zekeridou's team modified the patients' T cells in the lab. With just a single therapy session, patients were back on their feet. They are now able to work and exercise without any assistance. This research has brought new hope for severe patients around the world.",
   "topic": "health",
-  "impact": 9,
+  "impact": 10,
   "media": "video + photos",
   "videos": 2,
-  "photos": 1,
-  "source": "Good News Network",
-  "link": "https://www.goodnewsnetwork.org/infant-goes-from-110-seizures-a-day-to-seizure-free-after-rare-treatment/",
+  "photos": 2,
+  "source": "The Optimist Daily: Making Solutions the News",
+  "link": "https://www.optimistdaily.com/2026/11/car-t-therapy-helps-stiff-person-syndrome-patients-walk-and-work-again/",
   "lead": {
-   "title": "Infant Goes from 110 Seizures a Day to Seizure-Free with Experimental Treatment",
-   "summary": "From the first day of his life, little infant Adnan has suffered a seizure roughly every 13 minutes. One can only imagine the reactions from his Dubai hospital bedside when, having received a still-experimental drug, his seizures stopped for the day. And for the week, and the week after that—and the week after that. The [&#8230;] The post Infant Goes from 110 Seizures a Day to Seizure-Free with Experimental Treatment appeared first on Good News Network .",
-   "source": "Good News Network",
-   "link": "https://www.goodnewsnetwork.org/infant-goes-from-110-seizures-a-day-to-seizure-free-after-rare-treatment/"
+   "title": "CAR-T therapy helps stiff person syndrome patients walk and work again",
+   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A cell therapy built to fight cancer is helping people with stiff person syndrome get back on their feet. In an early trial led by neurologists at Mayo Clinic, patients who had needed family members to help them walk and handle daily tasks regained enough function to return to work, exercise, and hobbies after a single round of CAR-T cell therapy. The results, published in JAMA Neurology , point to a treatment that targets the root of the disease instead of only easing its symptoms. A rare disease with no cure What stiff person syndrome does to the body Stiff person syndrome (SPS) is a rare autoimmune condition in which the immune system attacks the central nervous system. The result can be severe rigidity throughout the body, painful muscle spasms, and frequent falls. Decades of research have produced treatments that can soften symptoms, but none that cure it. The condition drew global attention in December 2022, when singer Céline Dion revealed her diagnosis . In an Instagram video, she said it affected &#8220;every aspect of my daily life,&#8221; including her ability to sing. How CAR-T works against stiff person syndrome CAR-T therapy is already an established treatment for some blood cancers. Doctors extract a patient&#8217;s T cells, a type of immune cell, and engineer them in a lab to seek out and destroy specific targets. For this trial, the cells were redesigned to eliminate the immune cells that drive SPS, using a CD19-targeted therapy called mivocabtagene autoleucel. Each participant received a single treatment, and the study ran across three sites, Mayo Clinic among them. Dr. Anastasia Zekeridou , a neurologist and researcher at Mayo Clinic in Rochester, Minnesota, said the scale of the response stood out. &#8220;What was",
+   "source": "The Optimist Daily: Making Solutions the News",
+   "link": "https://www.optimistdaily.com/2026/11/car-t-therapy-helps-stiff-person-syndrome-patients-walk-and-work-again/"
   }
  },
  {
   "n": 2,
-  "headline_hi": "धारावी के स्कूल को बचाने की मुहिम",
-  "headline_en": "Campaign to save Dharavi's school",
-  "summary_en": "New Life School in Mumbai's Dharavi has been running for the past forty years. Five hundred and sixty young children come here to study every day. This school did not have ownership rights to its land. Now, amidst Dharavi's new redevelopment, saving this land is very important. Nineteen-year-old college student Daniel Gupta took on this responsibility. Along with his friends, he started a campaign named Dharavi Rising. In the beginning, against a target of twenty lakh, they raised twenty-two lakh rupees. Now their goal is to raise one and a half crore rupees for the school's land. Daniel believes that children's education should not stop under any circumstances. This campaign is giving a new identity to the future of the entire neighborhood.",
-  "topic": "education",
+  "headline_hi": "केरल के छात्र का अनोखा स्टार्टअप",
+  "headline_en": "Kerala Student's Unique Startup",
+  "summary_en": "Sixteen-year-old Raul John Aju from Kerala built a humanoid robot named Me-Bot when he was just twelve years old. Known as India's 'AI Kid', Raul taught himself robotics and artificial intelligence. Today, he runs his own AI startup company, AI-Realm Technologies. Raul is working on technology that proves helpful to people. His Project 47-X makes legal information easy to understand for ordinary citizens. He is also working on using technology in Indian languages and making education engaging. Raul has trained around five lakh students and professionals through classrooms and workshops. He presented his projects at the AI Journey 2026 conference held in Moscow, where he also interacted with the Russian President. Raul believes that AI exists to enhance human thinking.",
+  "topic": "people",
   "impact": 9,
   "media": "video + photos",
-  "videos": 1,
-  "photos": 2,
+  "videos": 2,
+  "photos": 1,
   "source": "The Better India : Latest Posts",
-  "link": "https://thebetterindia.com/young-achievers/daniel-gupta-dharavi-rising-new-life-school-fundraising-12807039",
+  "link": "https://thebetterindia.com/videos/he-built-a-robot-at-12-now-he-runs-an-ai-startup-12846850",
   "lead": {
-   "title": "A 40-Year-Old Dharavi School Needs Its Land. This 19-YO Is Leading the Fight",
-   "summary": "For 560 children at New Life School in Dharavi, Mumbai, the future of their education depends on one question: will their school continue to exist where it stands today? The preschool has been educating children in the neighbourhood for four decades. Yet, throughout its 40-year history, it has never owned the land on which it operates. Now, as Dharavi undergoes redevelopment, securing that land has become central to ensuring the school's future. An effort to help the institution do so has brought together an unlikely group: a 19-year-old college student, his friends and a community determined to preserve access to education for the neighbourhood's children. &nbsp; Taking on a fundraising campaign of this scale meant Daniel had to understand several areas beyond his college curriculum, including corporate social responsibility (CSR) funding, institutional philanthropy and campaign strategy. &nbsp; Daniel Gupta, a third-year advertising and media student at Mumbai University, is leading the effort through an initiative called Dharavi Rising. After raising Rs 22 lakh against an initial target of Rs 20 lakh for the school's expansion, the team has now set its sights on a much larger goal: Rs 1.5 crore to help the school secure its land and continue serving children in the neighbourhood. For Daniel, the initiative is about more than keeping a school open. It is also an attempt to change how people see Dharavi, a neighbourhood often discussed through the lens of overcrowding, poverty and redevelopment, rather than through the lives, aspirations and institutions of the people who call it home. And he is learning to take on this challenge while still attending college, without any prior fundraising experience or an established professional network. Building a movement around a ",
+   "title": "He Built a Robot at 12! Now He Runs an AI Startup",
+   "summary": "At just 12, Raul John Aju built a humanoid robot called Me-bot. Today, at 16, the Kerala teenager has his own AI startup and a growing list of projects aimed at making technology more useful to people. Popularly known as India’s ‘AI Kid’, Raul taught himself about robotics and artificial intelligence, turning his curiosity into a career much earlier than most. Through his startup, AIRealm Technologies, he is working on tools that can simplify legal information, make learning more interactive and help people use technology in Indian languages. One of his projects, Project 47X, aims to make legal information easier for ordinary citizens to understand. He has also taken his passion for AI to classrooms and workshops, reportedly training nearly 5 lakh students and professionals. His work recently caught international attention when he presented his projects at the AI Journey 2026 conference in Moscow, where he interacted with the Russian President. For Raul, the future of AI isn’t about machines thinking for us, but about helping us think better. As he says, “AI will not replace you. But someone using AI will.” #RaulJohnAju #AIKidOfIndia #ArtificialIntelligence #younginnovators #AIStartup #YoungInnovator #TeenEntrepreneur #Kerala #IndianInnovation #Robotics #FutureOfAI #AIForEducation #TechForGood #YoungEntrepreneurs #TheBetterIndia [Raul John Aju AI Kid of India, Raul John Aju AI startup, 16-year-old Indian AI entrepreneur, Kerala teenage AI innovator]",
    "source": "The Better India : Latest Posts",
-   "link": "https://thebetterindia.com/young-achievers/daniel-gupta-dharavi-rising-new-life-school-fundraising-12807039"
+   "link": "https://thebetterindia.com/videos/he-built-a-robot-at-12-now-he-runs-an-ai-startup-12846850"
   }
  },
  {
   "n": 3,
-  "headline_hi": "लॉस एंजेलिस में तेल खनन पर रोक",
-  "headline_en": "Ban on oil drilling in Los Angeles",
-  "summary_en": "There is news of a big victory for the environment from the American city of Los Angeles. People living near oil wells there had been troubled for years. Toxic gases and methane were causing an increase in respiratory illnesses among residents. Wendy Miranda and her organization fought against this for ten years. Both Wendy and her mother were battling asthma. Now the city council has imposed a complete ban on oil drilling in the city. An immediate ban has been placed on drilling new wells. All old wells will be permanently shut down over the next twenty years. Los Angeles has become the largest city in America to take such a historic step. This decision will allow millions of people to get clean and healthy air.",
-  "topic": "environment",
-  "impact": 9,
-  "media": "video + photos",
-  "videos": 2,
-  "photos": 2,
-  "source": "The Optimist Daily: Making Solutions the News",
-  "link": "https://www.optimistdaily.com/2026/11/after-a-decade-of-community-pressure-la-bans-oil-drilling-for-good/",
-  "lead": {
-   "title": "After a decade of community pressure, LA bans oil drilling for good",
-   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For more than a decade, residents in some of Los Angeles&#8217;s most densely populated neighborhoods have lived alongside oil wells: down the street from active drilling operations, near idle wells leaking methane, in communities where benzene and hydrogen sulfide from nearby extraction have been connected to higher rates of respiratory illness and reduced lung function. On October 28, the LA City Council voted to end that. The ordinance bans new drilling immediately, prohibits the deepening or redrilling of existing wells, and requires all active operations within city limits to phase out over the next 20 years. Los Angeles is now the largest city in the United States to ban oil extraction, and the first to kick the industry out entirely. A decade of community pressure It took more than ten years to get here, and Wendy Miranda, a policy director with Esperanza Community Housing , has been campaigning with STAND-LA , a coalition of community groups working to end neighborhood drilling, for most of that time. &#8220;Front-line communities have pushed the city for a solution for this for over a decade,&#8221; she said. For Miranda, the campaign was personal as much as political. She and her mother both have asthma , and many of the communities closest to the wells are working-class neighborhoods of color where residents have absorbed the health costs of extraction for generations. &#8220;Frontline communities have been experiencing or have experienced for decades living near these toxic sites and having to pay for that with their health,&#8221; she said. California&#8217;s oil industry expanded rapidly in the early 20th century, when the state produced roughly a quarter of the world&#8217;s oil. Much of that production was in and arou",
-   "source": "The Optimist Daily: Making Solutions the News",
-   "link": "https://www.optimistdaily.com/2026/11/after-a-decade-of-community-pressure-la-bans-oil-drilling-for-good/"
-  }
- },
- {
-  "n": 4,
-  "headline_hi": "शरणार्थी बच्चों की अनोखी पाठशाला",
-  "headline_en": "A unique school for refugee children",
-  "summary_en": "More than seventeen thousand people live in Zimbabwe's Tongogara refugee camp. In the year twenty-twenty, schools there were closed due to the lockdown. Young Prince Bashangezi and his companions did not just sit back and wait. They formed a study group named Tweens for refugee children. Older students began teaching younger children for free right inside the camp. Despite a lack of resources, these students encouraged one another. An organization named Education Matters Africa also fully supported them. This campaign became a means to keep children's education going during difficult times. This effort by Prince proves that if the resolve is strong, anything is possible. Now this group has become the foundation for a better future for the camp's children.",
-  "topic": "education",
+  "headline_hi": "नागालैंड में पैंगोलिन बचाने की मुहिम",
+  "headline_en": "Campaign to Save Pangolins in Nagaland",
+  "summary_en": "Villagers in Nagaland have given rare wildlife a new lease on life through a unique initiative. In the Meluri area, an endangered Chinese pangolin was recently spotted crossing a road. Local villager Ngoshutho Ngouri immediately alerted forest department officials. Upon examination, officials found the pangolin completely healthy. After this, it was released into a safe, dense forest far away from human settlement. This awareness was the result of an impressive football tournament held a few weeks ago. The Wildlife Trust of India and the Forest Department had organized the Pangolin Cup. More than ten thousand people from eight villages participated in this tournament. During the games, people were taught that pangolins protect forests by eating termites. Following this, the Pochury Hoho organization banned hunting them across thirty villages. A fine of fifty thousand rupees has also been set for breaking the rules.",
+  "topic": "animals",
   "impact": 8,
-  "media": "video + photos",
-  "videos": 2,
-  "photos": 2,
-  "source": "The Optimist Daily: Making Solutions the News",
-  "link": "https://www.optimistdaily.com/2026/11/prince-bashangezi-turned-personal-loss-into-peer-tutoring-for-refugee-students/",
-  "lead": {
-   "title": "Prince Bashangezi turned personal loss into peer tutoring for refugee students",
-   "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM This article is part of The Optimist Daily&#8217;s Local Changemakers 2026 series, spotlighting changemakers 30 and under. In March 2020, COVID lockdowns shuttered schools around the world, including at Tongogara Refugee Camp in Zimbabwe, where Prince Bashangezi was completing his A-Level studies. The camp sits near the Mozambique border, home to more than 17,000 people displaced by conflict across central and eastern Africa. Formal schooling stopped. Prince and a group of fellow A-Level students at USAP Community School, a school serving refugee youth in the camp, decided not to wait for it to resume. They founded TWEENS : Together We Educationally Empower Non-privileged Students. The model was built around what they had: each other. Teaching from inside the camp TWEENS began as a service learning project, with refugee students tutoring younger students in the same camp. The premise was direct. These were students who understood exactly what it meant to study without resources, without stability , often without continuous access to teachers, and in many cases without families to support them. They knew the particular difficulty of trying to build a future from inside a displaced population. So they taught each other. The program was supported by Education Matters Africa , a Zimbabwe-based nonprofit, and launched at a moment when any alternative to organized education was better than none. What began during a global lockdown became something that outlasted it. Prince was also a Waterford Kamhlaba UWC of Southern Africa alumnus, a school known for selecting students across conflict zones and economic hardship who show unusual potential and commitment. That network eventually connected him to the Global Student Haven Initiative at Pomo",
-   "source": "The Optimist Daily: Making Solutions the News",
-   "link": "https://www.optimistdaily.com/2026/11/prince-bashangezi-turned-personal-loss-into-peer-tutoring-for-refugee-students/"
-  }
- },
- {
-  "n": 5,
-  "headline_hi": "ऑटिज्म से जूझ रहे युवाओं का सहारा",
-  "headline_en": "Support for youth living with autism",
-  "summary_en": "A special place has been created in Montana, America, for adults living with autism. It is known as Erik's Ranch & Retreats. It was started by Kathryn Nordberg for the future of her son, Erik. This beautiful farm spans across two hundred and thirty acres of land. Horseback riding and trekking are offered to visiting tourists. All these operations are managed by young people with autism. They work here as guides, cooks, and tour leaders. They receive full wages and accommodation for their hard work. Here, they are learning to lead an independent life with confidence. This farm is bringing a huge change to the lives of these young people.",
-  "topic": "people",
-  "impact": 8,
-  "media": "video + photos",
-  "videos": 2,
-  "photos": 2,
-  "source": "Reasons to be Cheerful",
-  "link": "https://reasonstobecheerful.world/montana-guest-ranch-employing-autistic-people/",
-  "lead": {
-   "title": "The Montana Ranch Where Autistic People Are Wranglers and Guides",
-   "summary": "T he staff at Erik’s Ranch &amp; Retreats has a saying: Sheets, towels and lives changed daily . &nbsp; Erik’s Ranch is a guest retreat where autistic people are concierges, guides, wranglers, cooks and more. Located on 230 acres of pristine pasture and wilderness near Livingston, Montana, the ranch is less than an hour from Yellowstone National Park. It offers horseback riding, fly fishing, nature hikes, history walks and experiences with ranch animals and wildlife — most led or assisted by paid neurodivergent “members,” most of whom also live on the property. The inspiration for Erik’s Ranch dates back to 2008, when founder Kathryn Nordberg was pondering how her son, Erik, whom she described as “a moderately functioning teenager with autism,” would live as an adult — and particularly what would happen when she was no longer around. Ranch manager Cameron Porter (in black hat) and member John Rekedal help a visitor from New Jersey mount her steed for a trail ride. Credit: Jodi Hausen “As someone challenged with expressive language, there weren’t very many opportunities for kids like him,” she said, sitting in the well-appointed kitchen of the ranch’s six-bedroom lodge. So she established a nonprofit with a boutique-style hotel in Edina, Minnesota, where, even after she’s gone, Erik and others like him can live, work and thrive. There, adults on the autism spectrum work and live independently and are guided by life coaches toward achieving personal goals like interviewing, equine or cooking skills; or setting up an Etsy page to sell their artwork. Weighed down by negative news? Enter your email below to receive our smart, uplifting newsletters. Or click here to choose exactly which ones you want [contact-form-7] Using a similar model, in 2014 Nordberg opened the Montana ",
-   "source": "Reasons to be Cheerful",
-   "link": "https://reasonstobecheerful.world/montana-guest-ranch-employing-autistic-people/"
-  }
- },
- {
-  "n": 6,
-  "headline_hi": "हवा से बिजली बनाने का नया प्लांट",
-  "headline_en": "New plant generating electricity from air",
-  "summary_en": "Big news regarding clean energy has emerged from western China. The world's largest liquid-air energy storage plant has begun operations there. This plant is a new way to store green energy for long periods. In this process, clean electricity is used to cool air under extreme pressure. The pressure is so high that the air turns into liquid form. When needed, this liquid air is released rapidly. This spins turbines and generates affordable electricity. This method is considered extremely safe for the environment and cost-effective. It will help prevent the wastage of renewable energy. This project is a major step toward providing the world with clean power.",
-  "topic": "science",
-  "impact": 8,
-  "media": "video + photos",
-  "videos": 2,
-  "photos": 2,
-  "source": "Good News Network",
-  "link": "https://www.goodnewsnetwork.org/worlds-largest-liquid-air-renewable-energy-storage-system-switches-on/",
-  "lead": {
-   "title": "China Switches on World’s Biggest Example of New, Cheap Green Energy Storage",
-   "summary": "The world&#8217;s largest demonstration plant for a new kind of renewable energy storage is up and running in the west of the China. Called liquid-air energy storage (LAES) the plant uses renewable electricity to compress air to extreme densities until it turns to liquid. It can then be rapidly released to power a turbine and [&#8230;] The post China Switches on World&#8217;s Biggest Example of New, Cheap Green Energy Storage appeared first on Good News Network .",
-   "source": "Good News Network",
-   "link": "https://www.goodnewsnetwork.org/worlds-largest-liquid-air-renewable-energy-storage-system-switches-on/"
-  }
- },
- {
-  "n": 7,
-  "headline_hi": "काई से सजी शहरों की दीवारें",
-  "headline_en": "City walls decorated with moss",
-  "summary_en": "In the city of Aachen, Germany, a unique initiative began in the year twenty-twelve. Artist Philipp Wallisfurth wanted to save a one hundred and fifty-year-old tree. Instead of spray paint, he used natural moss. With the help of yogurt, he wrote a message of greenery on a construction wall. People really loved this living art grown on walls. Following this, Philipp developed a new technique to create bio-graffiti using moss. In Cologne as well, he decorated an eight-meter wall with moss. Philipp now lives in Berlin and does this work in several countries. He is turning lifeless concrete walls into lush green art. His art is bringing cities closer to nature.",
-  "topic": "environment",
-  "impact": 7,
-  "media": "video + photos",
-  "videos": 1,
-  "photos": 2,
-  "source": "Reasons to be Cheerful",
-  "link": "https://reasonstobecheerful.world/moss-as-living-infrastructure/",
-  "lead": {
-   "title": "Imagining the Mossy Cities of the Future",
-   "summary": "This story has been co-published by Reasons to be Cheerful and the Outrider Foundation . I n 2012, Philip Wallisfurth wanted to save a tree. Citizens in Aachen, Germany, were protesting plans for a shopping center that threatened a 150-year-old tree. Wallisfurth , then an aspiring street artist, wondered if he could use moss — instead of his usual spray can — to support the campaign. He harvested moss from a local park, used yogurt as an adhesive and stuck two-meter-high letters onto the construction fence, spelling out “greener living.” The reactions surprised him. “People loved it,” he recalls. “Many took pictures and some spontaneously hung flowers in small vases onto the fence.” He had stumbled upon a medium that was soft, tactile and alive — and a natural way of occupying public space. YouTube tutorials suggested mixing moss with buttermilk in a blender, but the results disappointed him. Through trial and error with different mosses and yogurts, he developed his own approach to making “bio-graffiti.” Artist Philip Wallisfurth developed his own approach to making “bio-graffiti with moss.” Courtesy of Philip Wallisfurth Two years later, whiskey maker Jack Daniel’s hired him for a campaign. In Cologne, Wallisfurth covered an eight-by-eight-meter wall with moss lettering, spelling out a motto he lives by: never give up trying to do what you really want to be happy Now an artist with international projects and a studio in Berlin, Wallisfurth, 42, mostly paints large, colorful murals and designs anamorphic installations, room-filling works that seem to change shape depending on the viewer’s perspective. But moss continues to appeal to him for several reasons. He feels it’s uniquely suited to transform uninspiring urban spaces into places that feel more welcoming — and it",
-   "source": "Reasons to be Cheerful",
-   "link": "https://reasonstobecheerful.world/moss-as-living-infrastructure/"
-  }
- },
- {
-  "n": 8,
-  "headline_hi": "सर्पगंधा से ब्लड प्रेशर का इलाज",
-  "headline_en": "Treating blood pressure with Sarpagandha",
-  "summary_en": "In the year nineteen forty-nine, treating high blood pressure was very difficult. There were no definitive medicines to protect patients' hearts and blood vessels. At KEM Hospital in Bombay, Dr. Rustom Jal Vakil worked on this. He began in-depth research on the traditional Indian plant Sarpagandha. The roots of this plant had been used in India for centuries. Dr. Vakil studied it closely on his patients for ten years. He proved that Sarpagandha could safely lower blood pressure. His hard work earned the Indian herb a place in modern medical science. This discovery opened a new path for treating millions of patients worldwide. Even today, this research is considered a great milestone in the Indian medical world.",
-  "topic": "health",
-  "impact": 7,
   "media": "video + photos",
   "videos": 2,
   "photos": 2,
   "source": "The Better India : Latest Posts",
-  "link": "https://thebetterindia.com/health-care/rustom-jal-vakil-high-blood-pressure-12805674",
+  "link": "https://thebetterindia.com/wildlife/india-community-led-wildlife-conservation-pangolin-whale-shark-rescue-12845533",
   "lead": {
-   "title": "In 1949, This Bombay Doctor Showed How an Indian Plant Could Lower High BP",
-   "summary": "In the late 1940s, a diagnosis of high blood pressure could leave a patient with few reliable treatment options. Doctors knew hypertension could damage the heart and blood vessels, but finding a medicine that consistently lowered blood pressure remained a formidable challenge.&nbsp; Among the remedies being tried were sedatives and an assortment of drugs whose effectiveness was uncertain. In Bombay, now Mumbai, cardiologist Dr Rustom Jal Vakil was investigating a different possibility. At King Edward Memorial Hospital, he turned his attention to Rauwolfia serpentina, a plant whose roots had been used in Indian traditional medicine for centuries. Its potential was not entirely unknown in India, but its value had yet to gain widespread acceptance in Western medicine. Vakil's research would help change that. The plant doctors had overlooked The plant, also known as sarpagandha, had a long history in Indian medicine. Its roots had been used for a range of ailments, including snakebites, fever and mental distress. But traditional use alone could not establish whether it was effective against hypertension , or how safely it could be used. &nbsp; Known as sarpagandha, Rauwolfia serpentina had been used in Indian traditional medicine for centuries to treat various ailments. Photograph: (Amazon) &nbsp; Vakil approached the question as a clinician and researcher. After returning to India in 1938, following medical training in London, he built a practice around heart disease. He began systematically collecting clinical observations from patients treated with Rauwolfia, examining whether their blood pressure fell and whether the treatment was tolerable. Ten years of evidence Over the next decade, he gathered evidence from his own patients and reviewed the experiences of other physi",
+   "title": "How a Football Tournament in Nagaland Brought 30 Villages Together to Ban Pangolin Hunting",
+   "summary": "On 24 November 2026, Ngoushutho Ngouri spotted an unusual animal crossing a road near a residential area in Meluri, Nagaland. It was a Chinese pangolin, a critically endangered mammal threatened by hunting and the illegal wildlife trade. Ngouri alerted forest officials, who rushed to the spot, examined the animal and found it healthy and uninjured. The pangolin was safely released into a forest habitat away from human settlements. Just weeks earlier, the local community had come together over a shared love for football and made a collective decision to protect this very animal. Across Nagaland, Manipur and Gujarat, similar efforts are showing how everyday decisions by residents, village leaders, farmers and fishers can help protect some of the world's most threatened species. A football tournament with a purpose In October 2026, eight football clubs from neighbouring villages came together in Nagaland for a rather unusual sporting event: the Pangolin Cup. Organised by the Wildlife Trust of India (WTI) , in collaboration with the Meluri Range Sports Association and the Nagaland Forest Department, the six-day tournament attracted at least 10,000 participants and spectators. Between the excitement of football matches, residents learnt about pangolins, why they are hunted for their meat and scales, and how these animals help maintain forest ecosystems by feeding on ants and termites. What followed went well beyond the football field. The Pochury Hoho, the apex leadership body of the Pochury Naga community, passed a resolution banning pangolin hunting across 30 villages. Anyone found hunting or trading the animal would face a fine of Rs 50,000. Weeks later, Ngouri's decision to alert forest officials offered a tangible example of how such awareness could translate into actio",
    "source": "The Better India : Latest Posts",
-   "link": "https://thebetterindia.com/health-care/rustom-jal-vakil-high-blood-pressure-12805674"
+   "link": "https://thebetterindia.com/wildlife/india-community-led-wildlife-conservation-pangolin-whale-shark-rescue-12845533"
+  }
+ },
+ {
+  "n": 4,
+  "headline_hi": "नसों को शांत करेगा नया रिस्टबैंड",
+  "headline_en": "New Wristband Will Calm Nerves",
+  "summary_en": "A special wristband has been developed at the University of Nottingham. This wristband sends mild electrical pulses into the wrist nerve. It has proven extremely helpful for some people struggling with Tourette's. Within moments of turning it on, their tics calm down. When a fifteen-year-old girl tried it for the first time, she described it as the best day of her life. This effort of science raises hope of bringing immediate relief to such people.",
+  "topic": "science",
+  "impact": 8,
+  "media": "photos",
+  "videos": 0,
+  "photos": 2,
+  "source": "The Optimist Daily: Making Solutions the News",
+  "link": "https://www.optimistdaily.com/2026/11/podcast-transcript-november-20th-2026-a-tourettes-wristband-a-trash-map-and-why-you-dread-your-plans/",
+  "lead": {
+   "title": "Podcast Transcript November 20th, 2026— A Tourette’s wristband, a trash map and why you dread your plans",
+   "summary": "Episode Description: A wristband developed at the University of Nottingham sends small electrical pulses to a nerve in your wrist, and for some people with Tourette&#8217;s, their tics settle within moments of switching it on. One 15-year-old called the first time she tried it the best day of her life. Arielle and Karissa also get into a Greek ship that turned seven years of beach trash into a pollution map, a cancer therapy helping people with Céline Dion&#8217;s rare condition walk again, and the real reason you want to cancel plans you were excited to make. Learn more about April Surac and NeuraSensa: https://www.instagram.com/neurasensa/ If you have questions, comments, feedback, suggestions, or just want to say hi, send a message to: podcast@optimistdaily.com . Want to be part of the Optimism Movement? Become an Emissary . Subscribe to our FREE Daily/Weekly Newsletter and follow us on Instagram , X , and Blue Sky . The Optimist Daily is a project of the World Business Academy. Donate link: https://www.optimistdaily.com/donate-to-support-the-optimist-daily/?lsc=41ef528d Theme and all original music by Marvin Lanes Transcript: Welcome and catch-up Arielle: Hi, I&#8217;m Arielle. Karissa: And I&#8217;m Karissa. Arielle: And welcome to The Optimist Daily&#8217;s Weekly Roundup. How are you doing, Karissa? Karissa: I&#8217;m doing well over here. I&#8217;m feeling grateful and grounded as we head into the Thanksgiving week next week here in the US. Arielle: Do you have any fun Thanksgiving plans? Karissa: Um, I have multiple Thanksgivings actually I&#8217;ll be attending. So this weekend will be my Thanksgiving with my immediate family because everyone is kind of doing different things on actual Thanksgiving Day. And then I&#8217;ll be spending actual Thanksgiving with ",
+   "source": "The Optimist Daily: Making Solutions the News",
+   "link": "https://www.optimistdaily.com/2026/11/podcast-transcript-november-20th-2026-a-tourettes-wristband-a-trash-map-and-why-you-dread-your-plans/"
+  }
+ },
+ {
+  "n": 5,
+  "headline_hi": "बिना पानी कपड़े धोएगी नई मशीन",
+  "headline_en": "New Machine Will Wash Clothes Without Water",
+  "summary_en": "Work is now underway on a new technology to wash clothes without water and the heat of a dryer. Originally developed to clean aerospace parts, this technology uses carbon dioxide. Under pressure, this gas turns into a liquid that penetrates fabric fibers to remove oil and dirt. As soon as the pressure drops, it turns back into a gas, leaving the clothes clean and dry. Neither does dirty water drain out, nor is a dryer needed. Tersus Solutions has built such high-pressure industrial washers. An average family washes clothes around three hundred times a year, using thousands of gallons of water. Now, major companies like LG and Samsung are considering adapting this technology for homes. Making it fit home budgets and spaces remains a major challenge.",
+  "topic": "science",
+  "impact": 8,
+  "media": "video + photos",
+  "videos": 1,
+  "photos": 2,
+  "source": "Reasons to be Cheerful",
+  "link": "https://reasonstobecheerful.world/carbon-dioxide-laundry-machine/",
+  "lead": {
+   "title": "The Waterless, Hyper-Efficient Machines That Clean Clothes With Carbon Dioxide",
+   "summary": "This story was originally published by Grist . Sign up for Grist’s weekly newsletter here . Doing the laundry has grown easier and more efficient over the years, yet two things have always remained the same: A washing machine needs water, and a dryer needs heat. Technology designed to clean aerospace parts reimagines the process by ditching both of those in favor of an unlikely substitute: carbon dioxide, the very gas we’re trying so hard to contain. Under pressure, CO2 becomes a low-viscosity liquid capable of penetrating fabrics and carrying away oils and grime. When depressurized, it reverts to a gas, leaving clothes clean and dry. No wastewater. No dryer. Beyond its novelty, the idea could clean up a resource-intensive chore. The average family runs roughly 300 loads a year, consuming thousands of gallons of water. And more than 80 percent of U.S. households own a dryer, with one study putting the annual CO2 emissions from machine drying alone at 27 million metric tons . Tersus Solutions’ industrial CO2 washers use high pressure to turn carbon dioxide into a liquid that can clean fabrics without water. The machines’ bulky pressure chambers, pumps, pipes and compressors illustrate the challenge appliance makers face in trying to shrink the technology for household use. Courtesy of Teresus Solutions Long confined to industrial operations, liquid-CO2 cleaning is getting a second look from appliance giants LG and Samsung — this time for the home. Still, shrinking a technology built around bulky, high-pressure machinery to fit both a laundry room and household budget is a tall order. No less challenging is doing so without washing away the environmental gains that make waterless, dryerless laundry so enticing in the first place. Just getting this far has taken decades. H",
+   "source": "Reasons to be Cheerful",
+   "link": "https://reasonstobecheerful.world/carbon-dioxide-laundry-machine/"
+  }
+ },
+ {
+  "n": 6,
+  "headline_hi": "फोन बैन से सुधरे बच्चों के नंबर",
+  "headline_en": "Phone Bans Improve Children's Scores",
+  "summary_en": "With the growing use of smartphones in America, a decline in children's performance had been observed in schools. Now, a new study reveals that banning phones in schools is improving children's test scores. This research has been published by Harvard's Center for Education Policy Research. Around 33 lakh students from grades three to ten were included in this study. It compared math and reading test scores of children from schools with strict phone bans against those without bans. The results showed that in schools where phones were banned, a modest, yet positive and gradual improvement was recorded in children's performance. This data shows that phone bans are bringing about a steady, positive change in learning.",
+  "topic": "education",
+  "impact": 8,
+  "media": "video + photos",
+  "videos": 2,
+  "photos": 1,
+  "source": "Reasons to be Cheerful",
+  "link": "https://reasonstobecheerful.world/what-were-reading-phone-bans-improving-test-scores/",
+  "lead": {
+   "title": "What We’re Reading: Phone Bans Are Improving Kids’ Test Scores",
+   "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you&#8217;ve been reading at info@reasonstobecheerful.world and we just might feature it here. Get smart Over the last decade, the rise of smartphones across the U.S. has coincided with a significant drop in kids’ performance at school. Now, as the New York Times reports in a story shared by Executive Editor Will Doig, a new study has found that school phone bans are leading to modest improvements. Published this week by the Center for Education Policy Research at Harvard, the study included 3.3 million students in third through tenth grade, comparing the math and reading test scores of students at schools with and without strict phone bans. Though the gains seen at the schools with phone bans were modest, they suggest that gradual improvement is underway. Will says: As a parent, there are so many reasons I’m in favor of banning phones at school, academics being just one of them. Still, it’s great to see data showing proof of concept on that aspect. Mapping roots In other phone-related news, there’s now an app that can help you find remarkable old trees. According to a Guardian article shared by Editorial Director Rebecca Worby, Ancient Trees offers a curated map of notable trees. “I thought it was quite a niche, geeky thing,” the app’s creator, Hidde Burgmans, told the Guardian, “but apparently more people are interested in ancient trees than I thought.” Becca says: On the one hand, using an app takes away the serendipity of just happening into a notable tree. On the other hand, I do like the idea of people detouring to see cool trees . What else we’re reading Minnesota announces ‘effective end’ to veteran homelessness, achieving decades-long goal — shared by Contribut",
+   "source": "Reasons to be Cheerful",
+   "link": "https://reasonstobecheerful.world/what-were-reading-phone-bans-improving-test-scores/"
   }
  }
 ]
