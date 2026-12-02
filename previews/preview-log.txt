@@ -4,30 +4,32 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[verify] story 0 flagged: The lead states that between 1,000 and 1,500 people came, not over 1,500. Additionally, the lead only quotes Ganesh Mehra describing how the river declined, not claiming that people are now returning with pride.
+[verify] story 1 flagged: The narration exaggerates the findings by describing the improvement as 'अच्छा सुधार' (good improvement), whereas the source specifically notes that the gains in test scores were 'modest' and 'small'.
 [main] 1 stories flagged - asking the writer to fix them...
-[main] approved order: ['स्कूलों में फ़ोन बैन से सुधार', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ पीड़ितों के बने मसीहा']
-[main] lead expanded 44 -> 289 words
-[main] story 1: shortened 147 -> 40 words
-[main] title (about the lead story): स्कूलों में फोन बैन से छात्रों की पढ़ाई में सुधार
+[main] approved order: ['फोन बैन से पढ़ाई में सुधार', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ रोग पीड़ितों को नया जीवन']
+[main] lead expanded 134 -> 352 words
+[main] story 1: shortened 307 -> 42 words
+[main] title (about the lead story): स्कूलों में फोन बैन से बच्चों की पढ़ाई में हुआ सुधार
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Improvement from phone bans in': best scores [8.0, 8.0, 7.0] (need 8)
-[stock] 'Improvement from phone bans in': 18 candidates, 2 matched
-[stock] 'Improvement from phone bans in': best scores [9.0, 8.0, 7.0] (need 8)
-[stock] 'Improvement from phone bans in': 24 candidates, 2 matched
-[main] story0: 2 video clip(s)
-[stock] 'Singri River gets a new life': best scores [3.0, 3.0, 2.0] (need 8)
-[stock] 'Singri River gets a new life': 24 candidates, 0 matched
-[stock] second try with broader searches: ['Clean river', 'Madhya Pradesh', 'Rural river', 'River landscape']
-[stock] 'Singri River gets a new life': best scores [6.0, 5.0, 4.0] (need 6)
-[stock] 'Singri River gets a new life': 24 candidates, 1 matched
-[main] story1: 3 AI illustration(s) added (no good stock footage)
+[stock] 'Phone Bans Improve Learning': best scores [8.0, 7.0, 7.0] (need 8)
+[stock] 'Phone Bans Improve Learning': 18 candidates, 1 matched
+[stock] 'Phone Bans Improve Learning': best scores [7.0, 7.0, 7.0] (need 8)
+[stock] 'Phone Bans Improve Learning': 24 candidates, 0 matched
+[stock] second try with broader searches: ['smartphone', 'school desk', 'empty classroom', 'school lockers']
+[stock] 'Phone Bans Improve Learning': best scores [7.0, 7.0, 7.0] (need 6)
+[stock] 'Phone Bans Improve Learning': 24 candidates, 2 matched
+[main] story0: 1 video clip(s)
+[stock] 'Singri River Gets a New Life': best scores [4.0, 4.0, 4.0] (need 8)
+[stock] 'Singri River Gets a New Life': 24 candidates, 0 matched
+[stock] second try with broader searches: ['clean river', 'Madhya Pradesh', 'riverfront', 'riverbank']
+[stock] 'Singri River Gets a New Life': best scores [6.0, 6.0, 4.0] (need 6)
+[stock] 'Singri River Gets a New Life': 24 candidates, 2 matched
 [main] story2: 4 AI illustration(s) added (no good stock footage)
 [main] 8 stock photos used
-[main] hook ready (8.6 s): स्कूलों में सख्त फोन प्रतिबंधों से मामूली सुधार हो सकता है, जो साल में एक या दो हफ्ते अतिरिक्त स्कूल जाने जैसा है। जानिए पूरी ख़बर।
-[main] video ready, 158 seconds
-[music] mixed in piano_sunrise.mp3
+[main] hook ready (8.8 s): क्या फोन बैन से सीखने में मदद मिल सकती है? अध्ययन के अनुसार सख्त बैन अंकों में मामूली सुधार से जुड़ा हो सकता है। जानिए पूरी ख़बर।
+[main] video ready, 168 seconds
+[music] mixed in piano_bright.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
