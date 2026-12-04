@@ -4,32 +4,30 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[verify] story 0 flagged: The narration adds claims not found in the source lead, including describing the river as a dry stream and stating that the elderly and children sit by the river in the evening to enjoy the clean air.
-[main] 1 stories flagged - asking the writer to fix them...
-[main] approved order: ['स्कूल में फ़ोन पाबंदी के अच्छे नतीजे', 'सिंगरी नदी को मिला नया जीवन', 'आर शिवा ने संवारी कई ज़िंदगियाँ']
-[main] lead expanded 46 -> 317 words
-[main] story 1: shortened 148 -> 42 words
+[main] approved order: ['स्कूलों में फ़ोन बैन से बेहतर नतीजे', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ पीड़ितों को मिला नया सम्मान']
+[main] lead expanded 38 -> 322 words
+[main] story 1: shortened 290 -> 40 words
 [main] title (about the lead story): स्कूलों में फोन बैन से बच्चों की पढ़ाई में सुधार
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Positive results of phone bans': best scores [8.0, 8.0, 7.0] (need 8)
-[stock] 'Positive results of phone bans': 18 candidates, 2 matched
-[stock] 'Positive results of phone bans': best scores [6.0, 5.0, 4.0] (need 8)
-[stock] 'Positive results of phone bans': 7 candidates, 0 matched
-[stock] second try with broader searches: ['smartphone', 'phone pouch', 'empty classroom', 'school hallway']
-[stock] 'Positive results of phone bans': best scores [7.0, 7.0, 6.0] (need 6)
-[stock] 'Positive results of phone bans': 24 candidates, 2 matched
+[stock] 'Better results with phone bans': best scores [8.0, 8.0, 7.0] (need 8)
+[stock] 'Better results with phone bans': 18 candidates, 2 matched
+[stock] 'Better results with phone bans': best scores [6.0, 6.0, 6.0] (need 8)
+[stock] 'Better results with phone bans': 24 candidates, 0 matched
+[stock] second try with broader searches: ['locked smartphone', 'empty classroom', 'school hallway', 'school lockers']
+[stock] 'Better results with phone bans': best scores [7.0, 6.0, 6.0] (need 6)
+[stock] 'Better results with phone bans': 24 candidates, 2 matched
 [main] story0: 2 video clip(s)
-[stock] 'Singri River gets a new life': best scores [5.0, 4.0, 3.0] (need 8)
-[stock] 'Singri River gets a new life': 24 candidates, 0 matched
-[stock] second try with broader searches: ['clean river', 'Narsinghpur India', 'rural river', 'riverbank']
-[stock] 'Singri River gets a new life': best scores [6.0, 6.0, 5.0] (need 6)
-[stock] 'Singri River gets a new life': 24 candidates, 2 matched
+[stock] 'Singari River gets a new lease': best scores [6.0, 5.0, 5.0] (need 8)
+[stock] 'Singari River gets a new lease': 24 candidates, 0 matched
+[stock] second try with broader searches: ['riverfront', 'flowing river', 'Narsinghpur India', 'rural river']
+[stock] 'Singari River gets a new lease': best scores [7.0, 6.0, 6.0] (need 6)
+[stock] 'Singari River gets a new lease': 24 candidates, 4 matched
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 9 stock photos used
-[main] hook ready (7.9 s): स्कूल में फोन पाबंदी से अंकों में सुधार जुड़ा हो सकता है, जो एक या दो अतिरिक्त हफ्ते की पढ़ाई के बराबर है। जानिए पूरी ख़बर।
-[main] video ready, 160 seconds
-[music] mixed in piano_glow.mp3
+[main] 11 stock photos used
+[main] hook ready (9.4 s): सख्त फोन प्रतिबंध से अंकों में मामूली सुधार जुड़ा हो सकता है, जो एक या दो अतिरिक्त सप्ताह की पढ़ाई के बराबर है। जानिए पूरी ख़बर।
+[main] video ready, 163 seconds
+[music] mixed in piano_hope.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
