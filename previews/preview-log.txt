@@ -4,34 +4,33 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[main] approved order: ['स्कूलों में फोन बैन के फायदे', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ पीड़ितों को मिला सहारा']
-[main] lead expanded 41 -> 319 words
-[main] story 1: shortened 312 -> 39 words
-[main] title (about the lead story): स्कूलों में फोन बैन से बच्चों की पढ़ाई में सुधार
+[verify] story 0 flagged: The narration claims over 1,500 people gathered (the source states between 1,000 and 1,500), claims people were moved to tears, and adds that panchayats are continuously monitoring water quality, none of which are in the source.
+[main] 1 stories flagged - asking the writer to fix them...
+[main] approved order: ['स्कूलों में फोन बैन से फायदा', 'सिंगरी नदी को मिला नया जीवन', 'अट्ठाईस सौ मरीजों को मिला सहारा']
+[main] lead expanded 40 -> 295 words
+[main] story 1: shortened 141 -> 40 words
+[main] title (about the lead story): स्कूलों में फोन बैन से सुधरी बच्चों की पढ़ाई
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Benefits of phone bans in scho': best scores [6.0, 6.0, 5.0] (need 8)
+[stock] 'Benefits of phone bans in scho': best scores [5.0, 4.0, 2.0] (need 8)
 [stock] 'Benefits of phone bans in scho': 18 candidates, 0 matched
-[stock] second try with broader searches: ['smartphone', 'phone locker', 'empty classroom', 'school hallway']
-[stock] 'Benefits of phone bans in scho': best scores [7.0, 5.0, 5.0] (need 6)
+[stock] second try with broader searches: ['smartphone', 'phone pouch', 'empty classroom', 'school hallway']
+[stock] 'Benefits of phone bans in scho': best scores [6.0, 5.0, 3.0] (need 6)
 [stock] 'Benefits of phone bans in scho': 18 candidates, 1 matched
-[stock] 'Benefits of phone bans in scho': best scores [7.0, 7.0, 7.0] (need 8)
-[stock] 'Benefits of phone bans in scho': 24 candidates, 0 matched
-[stock] second try with broader searches: ['smartphone on desk', 'phone storage pouch', 'empty classroom', 'school hallway']
-[stock] 'Benefits of phone bans in scho': best scores [7.0, 7.0, 7.0] (need 6)
-[stock] 'Benefits of phone bans in scho': 24 candidates, 2 matched
+[stock] 'Benefits of phone bans in scho': best scores [8.0, 7.0, 7.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 24 candidates, 1 matched
 [main] story0: 1 video clip(s)
-[stock] 'Singari River gets a new life': best scores [5.0, 4.0, 4.0] (need 8)
-[stock] 'Singari River gets a new life': 24 candidates, 0 matched
-[stock] second try with broader searches: ['clean river', 'Madhya Pradesh', 'scenic riverbank', 'river landscape']
-[stock] 'Singari River gets a new life': best scores [4.0, 4.0, 4.0] (need 6)
-[stock] 'Singari River gets a new life': 24 candidates, 0 matched
+[stock] 'Singri River gets a new life': best scores [4.0, 4.0, 3.0] (need 8)
+[stock] 'Singri River gets a new life': 24 candidates, 0 matched
+[stock] second try with broader searches: ['clean river', 'riverfront', 'Narsinghpur India', 'river landscape']
+[stock] 'Singri River gets a new life': best scores [5.0, 5.0, 4.0] (need 6)
+[stock] 'Singri River gets a new life': 24 candidates, 0 matched
 [main] story1: 3 AI illustration(s) added (no good stock footage)
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 6 stock photos used
-[main] hook ready (8.1 s): स्कूलों में सख्त फोन बैन से छात्रों के अंकों में मामूली सुधार जुड़ा हो सकता है। यह कैसे मददगार है, जानिए पूरी ख़बर।
-[main] video ready, 154 seconds
-[music] mixed in piano_bright.mp3
+[main] 5 stock photos used
+[main] hook ready (8.6 s): सख्त फोन बैन टेस्ट अंकों में मामूली सुधार से जुड़ा हो सकता है, जो एक या दो अतिरिक्त सप्ताह की पढ़ाई के बराबर है। जानिए पूरी ख़बर।
+[main] video ready, 157 seconds
+[music] mixed in piano_glow.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
