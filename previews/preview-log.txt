@@ -4,32 +4,29 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[verify] story 0 flagged: The claim that Ganesh Mehra is surprised to see the revived river water is not in the source lead, which only quotes him describing how the river originally declined.
-[verify] story 1 flagged: The narration inaccurately claims that Siva formed 12 self-help groups by distributing sewing machines, conflating separate details from the text.
-[main] 2 stories flagged - asking the writer to fix them...
-[main] approved order: ['फ़ोन पाबंदी से सुधरी बच्चों की पढ़ाई', 'सूखी सिंगरी नदी बनी फिर जीवनदायिनी', 'कुष्ठ मरीज़ों को दिया नया जीवन']
-[main] lead expanded 51 -> 332 words
-[main] story 1: shortened 156 -> 41 words
-[main] story 2: shortened 153 -> 52 words
-[main] title (about the lead story): स्कूलों में फोन पर रोक से सुधर रही बच्चों की पढ़ाई
+[verify] story 0 flagged: The narration claims that all villagers are very happy to see children playing there again, but the source only mentions children playing in memories of the river decades ago, not as a current event.
+[main] 1 stories flagged - asking the writer to fix them...
+[main] approved order: ['स्कूल में फोन पाबंदी से फायदा', 'सिंगरी नदी में लौटा नया जीवन', 'कुष्ठ पीड़ितों को दिया नया सहारा']
+[main] lead expanded 54 -> 337 words
+[main] story 1: shortened 142 -> 41 words
+[main] title (about the lead story): स्कूल में फोन पाबंदी से बच्चों की पढ़ाई में सुधार
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Phone ban improved children's ': best scores [8.0, 8.0, 7.0] (need 8)
-[stock] 'Phone ban improved children's ': 18 candidates, 2 matched
-[stock] 'Phone ban improved children's ': best scores [8.0, 8.0, 7.0] (need 8)
-[stock] 'Phone ban improved children's ': 24 candidates, 2 matched
+[stock] 'Benefits of phone bans in scho': best scores [8.0, 8.0, 7.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 18 candidates, 2 matched
+[stock] 'Benefits of phone bans in scho': best scores [9.0, 5.0, 4.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 24 candidates, 1 matched
 [main] story0: 2 video clip(s)
-[stock] 'Dry Singari River becomes a li': best scores [6.0, 5.0, 5.0] (need 8)
-[stock] 'Dry Singari River becomes a li': 24 candidates, 0 matched
-[stock] second try with broader searches: ['flowing river', 'Madhya Pradesh', 'Indian river landscape', 'river rejuvenation']
-[stock] 'Dry Singari River becomes a li': best scores [5.0, 5.0, 5.0] (need 6)
-[stock] 'Dry Singari River becomes a li': 24 candidates, 0 matched
-[main] story1: 3 AI illustration(s) added (no good stock footage)
+[stock] 'New life returns to Singri Riv': best scores [6.0, 6.0, 5.0] (need 8)
+[stock] 'New life returns to Singri Riv': 24 candidates, 0 matched
+[stock] second try with broader searches: ['riverfront', 'Madhya Pradesh', 'river bank', 'clean river']
+[stock] 'New life returns to Singri Riv': best scores [7.0, 7.0, 6.0] (need 6)
+[stock] 'New life returns to Singri Riv': 24 candidates, 4 matched
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 7 stock photos used
-[main] hook ready (8.9 s): स्कूलों में फोन बंद रखने से अंकों में मामूली सुधार जुड़ा हो सकता है, जो एक या दो अतिरिक्त सप्ताह जितना हो सकता है। जानिए पूरी ख़बर।
-[main] video ready, 163 seconds
-[music] mixed in piano_sunrise.mp3
+[main] 10 stock photos used
+[main] hook ready (9.4 s): क्या स्कूलों में फोन प्रतिबंध मददगार है? सख्त नियमों से गणित और पढ़ने के अंकों में मामूली सुधार जुड़ा हो सकता है। जानिए पूरी ख़बर।
+[main] video ready, 167 seconds
+[music] mixed in piano_bright.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
