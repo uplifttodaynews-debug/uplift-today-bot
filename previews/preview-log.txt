@@ -4,37 +4,32 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[main] approved order: ['स्कूलों में फोन बैन से फायदा', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ पीड़ितों के मददगार आर शिवा']
-[main] lead expanded 39 -> 310 words
-[main] story 1: shortened 331 -> 39 words
-[main] title (about the lead story): स्कूलों में फोन बैन से छात्रों की पढ़ाई में सुधार
+[verify] story 0 flagged: The narration states that more than 1,500 people attended the event (पंद्रह सौ से अधिक लोग), whereas the source lead states between 1,000 and 1,500 people gathered.
+[main] 1 stories flagged - asking the writer to fix them...
+[main] approved order: ['स्कूलों में फोन बैन का फायदा', 'सिंगरी नदी को मिला नया जीवन', 'अट्ठाईस सौ लोगों को नई ज़िंदगी']
+[main] lead expanded 55 -> 316 words
+[main] story 1: shortened 144 -> 41 words
+[main] title (about the lead story): स्कूलों में फोन बैन से बच्चों की पढ़ाई में सुधार
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] Pixabay skipped 'sunrise over the sea': 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g3f6dc3853e3361ba50370dbbb63e50fe9866d462c3984d5f59d1477eb5ecdfb12e843e196ddb75d32dfd34c35370ae5be23645e2c7f2a1b8bb79b7fa381c8364_1280.jpg
-[stock] 'Benefits of Phone Bans in Scho': best scores [8.0, 7.0, 7.0] (need 8)
-[stock] 'Benefits of Phone Bans in Scho': 18 candidates, 1 matched
-[stock] 'Benefits of Phone Bans in Scho': best scores [6.0, 5.0, 5.0] (need 8)
-[stock] 'Benefits of Phone Bans in Scho': 7 candidates, 0 matched
-[stock] second try with broader searches: ['smartphone lock pouch', 'no phone sign', 'empty classroom', 'school desks']
-[stock] 'Benefits of Phone Bans in Scho': best scores [7.0, 7.0, 6.0] (need 6)
-[stock] download skipped: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gc045c561c2d17011f4e480647441a693077aab62a238c6a7bfed62a2a771f4135db35aa7314b19f25b6383170a0b6f172795c3c3c0f643e5f703c9f09a35c96c_1280.jpg
-[stock] download skipped: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g6d047fcc6989361f83105f9490b368e2bbfe19962b374e412b4eb72e0a4af4794bb3835a3f05f90d916e36d72d717c49a9439a26a6e1222775a5cc29839f4983_1280.jpg
-[stock] 'Benefits of Phone Bans in Scho': 8 candidates, 0 matched
+[stock] 'Benefits of phone bans in scho': best scores [8.0, 7.0, 7.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 18 candidates, 1 matched
+[stock] 'Benefits of phone bans in scho': best scores [7.0, 6.0, 6.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 24 candidates, 0 matched
+[stock] second try with broader searches: ['phone lock pouch', 'smartphone on desk', 'empty classroom', 'school hallway']
+[stock] 'Benefits of phone bans in scho': best scores [7.0, 6.0, 6.0] (need 6)
+[stock] 'Benefits of phone bans in scho': 24 candidates, 2 matched
 [main] story0: 1 video clip(s)
-[main] story0: 3 AI illustration(s) added (no good stock footage)
-[stock] 'New Life for the Singri River': best scores [7.0, 2.0, 2.0] (need 8)
-[stock] 'New Life for the Singri River': 8 candidates, 0 matched
-[stock] second try with broader searches: ['clean river', 'Madhya Pradesh', 'clean riverbank', 'river landscape']
-[stock] 'New Life for the Singri River': best scores [7.0, 4.0, 3.0] (need 6)
-[stock] download skipped: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g07d48c2541f1001dc2862ec0a76d2d662b282dde27ec9613b7f4011379bfef8b2d7acbf6ab95eb9129a25fa112c51625d60f5473a87738dd192aef26ec56aed9_1280.jpg
-[stock] 'New Life for the Singri River': 8 candidates, 0 matched
-[main] story1: 3 AI illustration(s) added (no good stock footage)
+[stock] 'Singri River gets a new life': best scores [6.0, 5.0, 5.0] (need 8)
+[stock] 'Singri River gets a new life': 24 candidates, 0 matched
+[stock] second try with broader searches: ['clean river', 'riverfront', 'Narsinghpur India', 'riverbank landscape']
+[stock] 'Singri River gets a new life': best scores [7.0, 7.0, 6.0] (need 6)
+[stock] 'Singri River gets a new life': 24 candidates, 4 matched
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[stock] Pixabay skipped 'calm lake morning': 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gc218559fabbe6d29856eef4d6029ec2ffcd728739245f9a575a875e1354be65f2b2fe990da8c8205c691a1e661b4ea44379b3d866b552637565edfd8c1b5f4cc_1280.jpg
-[main] 2 stock photos used
-[main] hook ready (8.0 s): स्कूलों में सख्त फोन प्रतिबंध से छात्रों के अंकों में मामूली सुधार जुड़ा हो सकता है, जो वर्षों में बढ़ सकता है। जानिए पूरी ख़बर।
-[main] video ready, 164 seconds
-[music] mixed in piano_glow.mp3
+[main] 10 stock photos used
+[main] hook ready (6.9 s): अध्ययन के अनुसार स्कूलों में फोन पर सख्त रोक से छात्रों के अंकों में सुधार जुड़ा हो सकता है। जानिए पूरी ख़बर।
+[main] video ready, 155 seconds
+[music] mixed in piano_hope.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
