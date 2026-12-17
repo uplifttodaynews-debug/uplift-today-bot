@@ -4,32 +4,32 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[verify] story 0 flagged: The narration states that more than 1,500 people attended the event (पंद्रह सौ से अधिक लोग), whereas the source lead states between 1,000 and 1,500 people gathered.
+[verify] story 0 flagged: The narration attributes a statement to Ganesh Mehra ('नदी को फिर बहते देखना अद्भुत है') that is not found in the source lead.
 [main] 1 stories flagged - asking the writer to fix them...
-[main] approved order: ['स्कूलों में फोन बैन का फायदा', 'सिंगरी नदी को मिला नया जीवन', 'अट्ठाईस सौ लोगों को नई ज़िंदगी']
-[main] lead expanded 55 -> 316 words
-[main] story 1: shortened 144 -> 41 words
-[main] title (about the lead story): स्कूलों में फोन बैन से बच्चों की पढ़ाई में सुधार
+[main] approved order: ['स्कूलों में फोन बैन से बेहतर नतीजे', 'मध्य प्रदेश में ज़िंदा हुई सिंगरी नदी', 'कुष्ठ रोग पीड़ितों को नया जीवन']
+[main] lead expanded 42 -> 330 words
+[main] story 1: shortened 144 -> 39 words
+[main] title (about the lead story): स्कूलों में फोन बैन से सुधर रही बच्चों की पढ़ाई
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Benefits of phone bans in scho': best scores [8.0, 7.0, 7.0] (need 8)
-[stock] 'Benefits of phone bans in scho': 18 candidates, 1 matched
-[stock] 'Benefits of phone bans in scho': best scores [7.0, 6.0, 6.0] (need 8)
-[stock] 'Benefits of phone bans in scho': 24 candidates, 0 matched
-[stock] second try with broader searches: ['phone lock pouch', 'smartphone on desk', 'empty classroom', 'school hallway']
-[stock] 'Benefits of phone bans in scho': best scores [7.0, 6.0, 6.0] (need 6)
-[stock] 'Benefits of phone bans in scho': 24 candidates, 2 matched
+[stock] 'Better Results from Phone Bans': best scores [8.0, 7.0, 7.0] (need 8)
+[stock] 'Better Results from Phone Bans': 18 candidates, 1 matched
+[stock] 'Better Results from Phone Bans': best scores [7.0, 7.0, 5.0] (need 8)
+[stock] 'Better Results from Phone Bans': 24 candidates, 0 matched
+[stock] second try with broader searches: ['smartphone', 'empty classroom', 'school hallway', 'classroom desks']
+[stock] 'Better Results from Phone Bans': best scores [6.0, 6.0, 6.0] (need 6)
+[stock] 'Better Results from Phone Bans': 24 candidates, 2 matched
 [main] story0: 1 video clip(s)
-[stock] 'Singri River gets a new life': best scores [6.0, 5.0, 5.0] (need 8)
-[stock] 'Singri River gets a new life': 24 candidates, 0 matched
-[stock] second try with broader searches: ['clean river', 'riverfront', 'Narsinghpur India', 'riverbank landscape']
-[stock] 'Singri River gets a new life': best scores [7.0, 7.0, 6.0] (need 6)
-[stock] 'Singri River gets a new life': 24 candidates, 4 matched
+[stock] 'Singari River Revived in Madhy': best scores [5.0, 4.0, 4.0] (need 8)
+[stock] 'Singari River Revived in Madhy': 24 candidates, 0 matched
+[stock] second try with broader searches: ['riverfront promenade', 'Madhya Pradesh', 'clean river', 'riverbank walkway']
+[stock] 'Singari River Revived in Madhy': best scores [7.0, 6.0, 6.0] (need 6)
+[stock] 'Singari River Revived in Madhy': 24 candidates, 3 matched
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 10 stock photos used
-[main] hook ready (6.9 s): अध्ययन के अनुसार स्कूलों में फोन पर सख्त रोक से छात्रों के अंकों में सुधार जुड़ा हो सकता है। जानिए पूरी ख़बर।
-[main] video ready, 155 seconds
-[music] mixed in piano_hope.mp3
+[main] 9 stock photos used
+[main] hook ready (9.0 s): क्या स्कूलों में फोन प्रतिबंध से पढ़ाई बेहतर हो सकती है? नए अध्ययन अनुसार सख्त नियमों से अंकों में सुधार जुड़ा हो सकता है। जानिए पूरी ख़बर।
+[main] video ready, 167 seconds
+[music] mixed in piano_sunrise.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
