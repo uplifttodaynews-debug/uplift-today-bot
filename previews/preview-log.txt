@@ -1,36 +1,32 @@
 [news] fuller text fetched for: An IAS officer and village panchayats revive the S (3800 characters)
-[news] fuller text fetched for: R Siva, 72, has helped about 2,800 people affected (3800 characters)
 [main] using the 3 stories YOU approved, in your order
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[verify] story 0 flagged: The narration claims that local resident Ganesh Mehra was overjoyed to see the river clean, but the lead only quotes him recounting the river's historical decline and pollution.
+[verify] story 0 flagged: The narration adds unmentioned details not present in the lead, such as the construction of dams (बांध) and government machinery (सरकारी मशीनों).
 [main] 1 stories flagged - asking the writer to fix them...
-[main] approved order: ['स्कूल में फोन प्रतिबंध से सुधार', 'ग्रामीणों ने ज़िंदा की सिंगरी नदी', 'कुष्ठ रोगियों को दिया नया जीवन']
-[main] lead expanded 39 -> 319 words
-[main] story 1: shortened 149 -> 39 words
-[main] title (about the lead story): स्कूल में फोन पर पाबंदी से पढ़ाई में दिखा सुधार
+[main] approved order: ['फोन बैन से सुधरे टेस्ट स्कोर', 'सिंगरी नदी को मिला नया जीवन', 'मरीजों के मसीहा बने आर शिवा']
+[main] lead expanded 57 -> 300 words
+[main] story 1: shortened 144 -> 39 words
+[main] title (about the lead story): स्कूलों में फोन बैन से सुधरे बच्चों के टेस्ट स्कोर
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Improvement from school phone ': best scores [8.0, 8.0, 7.0] (need 8)
-[stock] 'Improvement from school phone ': 18 candidates, 2 matched
-[stock] 'Improvement from school phone ': best scores [7.0, 7.0, 6.0] (need 8)
-[stock] 'Improvement from school phone ': 24 candidates, 0 matched
-[stock] second try with broader searches: ['smartphone', 'United States', 'empty classroom', 'school hallway']
-[stock] 'Improvement from school phone ': best scores [7.0, 7.0, 7.0] (need 6)
-[stock] 'Improvement from school phone ': 24 candidates, 2 matched
+[stock] 'Test scores improve with phone': best scores [8.0, 8.0, 7.0] (need 8)
+[stock] 'Test scores improve with phone': 18 candidates, 2 matched
+[stock] 'Test scores improve with phone': best scores [8.0, 7.0, 6.0] (need 8)
+[stock] 'Test scores improve with phone': 24 candidates, 1 matched
 [main] story0: 2 video clip(s)
-[stock] 'Villagers revived the Singri R': best scores [4.0, 2.0, 2.0] (need 8)
-[stock] 'Villagers revived the Singri R': 24 candidates, 0 matched
-[stock] second try with broader searches: ['riverfront', 'Narsinghpur India', 'clean river', 'rural river landscape']
-[stock] 'Villagers revived the Singri R': best scores [5.0, 4.0, 4.0] (need 6)
-[stock] 'Villagers revived the Singri R': 24 candidates, 0 matched
+[stock] 'Singari River gets a new life': best scores [5.0, 2.0, 2.0] (need 8)
+[stock] 'Singari River gets a new life': 24 candidates, 0 matched
+[stock] second try with broader searches: ['riverfront', 'Narsinghpur India', 'river embankment', 'rural river landscape']
+[stock] 'Singari River gets a new life': best scores [6.0, 4.0, 4.0] (need 6)
+[stock] 'Singari River gets a new life': 24 candidates, 1 matched
 [main] story1: 3 AI illustration(s) added (no good stock footage)
 [main] story2: 4 AI illustration(s) added (no good stock footage)
 [main] 7 stock photos used
-[main] hook ready (7.9 s): स्कूल में फोन प्रतिबंध से अंकों में सुधार जुड़ा हो सकता है, जो एक या दो हफ्ते की अतिरिक्त पढ़ाई के बराबर है। जानिए पूरी ख़बर।
-[main] video ready, 163 seconds
-[music] mixed in piano_glow.mp3
+[main] hook ready (8.5 s): स्कूलों में फोन पर सख्त प्रतिबंध से छात्रों के टेस्ट अंकों में मामूली सुधार जुड़ा हो सकता है, जो आगे बढ़ सकता है। जानिए पूरी ख़बर।
+[main] video ready, 148 seconds
+[music] mixed in piano_hope.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
