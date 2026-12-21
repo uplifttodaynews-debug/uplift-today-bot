@@ -1,32 +1,38 @@
 [news] fuller text fetched for: An IAS officer and village panchayats revive the S (3800 characters)
+[news] fuller text fetched for: R Siva, 72, has helped about 2,800 people affected (3800 characters)
 [main] using the 3 stories YOU approved, in your order
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[verify] story 0 flagged: The narration adds unmentioned details not present in the lead, such as the construction of dams (बांध) and government machinery (सरकारी मशीनों).
-[main] 1 stories flagged - asking the writer to fix them...
-[main] approved order: ['फोन बैन से सुधरे टेस्ट स्कोर', 'सिंगरी नदी को मिला नया जीवन', 'मरीजों के मसीहा बने आर शिवा']
-[main] lead expanded 57 -> 300 words
-[main] story 1: shortened 144 -> 39 words
-[main] title (about the lead story): स्कूलों में फोन बैन से सुधरे बच्चों के टेस्ट स्कोर
+[verify] story 0 flagged: The narration claims more than 1,500 people gathered (पंद्रह सौ से ज्यादा), whereas the source lead states between 1,000 and 1,500 people came.
+[verify] story 1 flagged: The narration claims that all 2,800 families were given sewing machines and small shops (इन सभी परिवारों को), whereas the source lead only mentions buying three tailoring machines and renting street stalls for an initial project.
+[main] 2 stories flagged - asking the writer to fix them...
+[main] approved order: ['स्कूलों में फोन बैन से सुधार', 'मध्य प्रदेश में सिंगरी नदी पुनर्जीवित', 'कुष्ठ पीड़ितों को नई ज़िंदगी दी']
+[main] lead expanded 57 -> 322 words
+[main] story 1: shortened 146 -> 41 words
+[main] story 2: shortened 146 -> 48 words
+[main] title (about the lead story): स्कूलों में फोन बैन से बच्चों की पढ़ाई में सुधार
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Test scores improve with phone': best scores [8.0, 8.0, 7.0] (need 8)
-[stock] 'Test scores improve with phone': 18 candidates, 2 matched
-[stock] 'Test scores improve with phone': best scores [8.0, 7.0, 6.0] (need 8)
-[stock] 'Test scores improve with phone': 24 candidates, 1 matched
+[stock] 'Improvement from phone bans in': best scores [8.0, 8.0, 7.0] (need 8)
+[stock] 'Improvement from phone bans in': 18 candidates, 2 matched
+[stock] 'Improvement from phone bans in': best scores [7.0, 7.0, 6.0] (need 8)
+[stock] 'Improvement from phone bans in': 24 candidates, 0 matched
+[stock] second try with broader searches: ['smartphone locker', 'empty classroom', 'school hallway', 'classroom desks']
+[stock] 'Improvement from phone bans in': best scores [7.0, 7.0, 6.0] (need 6)
+[stock] 'Improvement from phone bans in': 24 candidates, 2 matched
 [main] story0: 2 video clip(s)
-[stock] 'Singari River gets a new life': best scores [5.0, 2.0, 2.0] (need 8)
-[stock] 'Singari River gets a new life': 24 candidates, 0 matched
-[stock] second try with broader searches: ['riverfront', 'Narsinghpur India', 'river embankment', 'rural river landscape']
-[stock] 'Singari River gets a new life': best scores [6.0, 4.0, 4.0] (need 6)
-[stock] 'Singari River gets a new life': 24 candidates, 1 matched
+[stock] 'Singri River revived in Madhya': best scores [4.0, 4.0, 3.0] (need 8)
+[stock] 'Singri River revived in Madhya': 24 candidates, 0 matched
+[stock] second try with broader searches: ['riverfront', 'Madhya Pradesh', 'clean river', 'riverbank landscape']
+[stock] 'Singri River revived in Madhya': best scores [7.0, 4.0, 3.0] (need 6)
+[stock] 'Singri River revived in Madhya': 24 candidates, 1 matched
 [main] story1: 3 AI illustration(s) added (no good stock footage)
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 7 stock photos used
-[main] hook ready (8.5 s): स्कूलों में फोन पर सख्त प्रतिबंध से छात्रों के टेस्ट अंकों में मामूली सुधार जुड़ा हो सकता है, जो आगे बढ़ सकता है। जानिए पूरी ख़बर।
-[main] video ready, 148 seconds
-[music] mixed in piano_hope.mp3
+[main] 8 stock photos used
+[main] hook ready (9.0 s): सख्त फोन प्रतिबंध से गणित और रीडिंग में मामूली सुधार देखा जा सकता है, जो एक या दो हफ्तों की पढ़ाई के बराबर हो सकता है। जानिए पूरी ख़बर।
+[main] video ready, 163 seconds
+[music] mixed in piano_sunrise.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
