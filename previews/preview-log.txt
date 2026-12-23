@@ -4,32 +4,27 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[verify] story 0 flagged: The narration adds a future plan not mentioned in the lead: that other small rivers in the district will now be restored in the same way.
-[main] 1 stories flagged - asking the writer to fix them...
-[main] approved order: ['स्कूलों में फ़ोन बैन से सुधार', 'गाँव वालों ने संवारी सिंगरी नदी', 'अट्ठाईस सौ लोगों को नया जीवन']
-[main] lead expanded 43 -> 321 words
-[main] story 1: shortened 154 -> 40 words
-[main] title (about the lead story): स्कूलों में फोन बैन से सुधरी बच्चों की पढ़ाई
+[main] approved order: ['स्कूलों में फोन बैन के फायदे', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ पीड़ितों को मिला नया सहारा']
+[main] lead expanded 39 -> 336 words
+[main] story 1: shortened 311 -> 41 words
+[main] title (about the lead story): स्कूलों में फोन बैन से सुधर रही बच्चों की पढ़ाई
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Improvement from Phone Bans in': best scores [8.0, 8.0, 8.0] (need 8)
-[stock] 'Improvement from Phone Bans in': 18 candidates, 3 matched
-[stock] 'Improvement from Phone Bans in': best scores [7.0, 6.0, 4.0] (need 8)
-[stock] 'Improvement from Phone Bans in': 24 candidates, 0 matched
-[stock] second try with broader searches: ['phone pouch', 'smartphone on desk', 'empty classroom', 'school hallway']
-[stock] 'Improvement from Phone Bans in': best scores [7.0, 6.0, 6.0] (need 6)
-[stock] 'Improvement from Phone Bans in': 24 candidates, 1 matched
+[stock] 'Benefits of Phone Bans in Scho': best scores [8.0, 8.0, 8.0] (need 8)
+[stock] 'Benefits of Phone Bans in Scho': 18 candidates, 3 matched
+[stock] 'Benefits of Phone Bans in Scho': best scores [9.0, 7.0, 6.0] (need 8)
+[stock] 'Benefits of Phone Bans in Scho': 24 candidates, 1 matched
 [main] story0: 3 video clip(s)
-[stock] 'Villagers Revive the Singri Ri': best scores [6.0, 5.0, 4.0] (need 8)
-[stock] 'Villagers Revive the Singri Ri': 24 candidates, 0 matched
-[stock] second try with broader searches: ['clean riverfront', 'Narsinghpur Madhya Pradesh', 'stone riverbank', 'rural river']
-[stock] 'Villagers Revive the Singri Ri': best scores [7.0, 6.0, 5.0] (need 6)
-[stock] 'Villagers Revive the Singri Ri': 24 candidates, 2 matched
+[stock] 'Singri River Gets a New Lease ': best scores [6.0, 4.0, 4.0] (need 8)
+[stock] 'Singri River Gets a New Lease ': 24 candidates, 0 matched
+[stock] second try with broader searches: ['riverfront', 'Narsinghpur India', 'clean river', 'river bank']
+[stock] 'Singri River Gets a New Lease ': best scores [7.0, 7.0, 7.0] (need 6)
+[stock] 'Singri River Gets a New Lease ': 24 candidates, 4 matched
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 9 stock photos used
-[main] hook ready (8.7 s): एक नए अध्ययन में स्कूलों में फोन पर सख्त पाबंदी से गणित और पढ़ने के अंकों में मामूली सुधार जुड़ा मिला है। जानिए पूरी ख़बर।
-[main] video ready, 165 seconds
-[music] mixed in piano_bright.mp3
+[main] 11 stock photos used
+[main] hook ready (9.0 s): स्कूलों में कड़े फोन प्रतिबंध से अंकों में मामूली सुधार जुड़ा हो सकता है, जो एक या दो अतिरिक्त सप्ताह मिलने के बराबर है। जानिए पूरी ख़बर।
+[main] video ready, 171 seconds
+[music] mixed in piano_glow.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
