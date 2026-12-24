@@ -4,27 +4,30 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[main] approved order: ['स्कूलों में फोन बैन के फायदे', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ पीड़ितों को मिला नया सहारा']
-[main] lead expanded 39 -> 336 words
-[main] story 1: shortened 311 -> 41 words
-[main] title (about the lead story): स्कूलों में फोन बैन से सुधर रही बच्चों की पढ़ाई
+[verify] story 0 flagged: The narration adds unsupported claims, including stating that the river was deepened ('नदी को फिर गहरा किया गया') and claiming that stone pitching and pathways transformed the river, whereas the lead states stone pitching and a pathway were part of a separate Rs 15 crore municipal proposal still under tender.
+[main] 1 stories flagged - asking the writer to fix them...
+[main] approved order: ['स्कूलों में फोन बैन के लाभ', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ पीड़ितों को मिला सहारा']
+[main] lead expanded 51 -> 341 words
+[main] story 1: shortened 140 -> 40 words
+[main] title (about the lead story): स्कूलों में फोन बैन से पढ़ाई में हुआ सुधार
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Benefits of Phone Bans in Scho': best scores [8.0, 8.0, 8.0] (need 8)
-[stock] 'Benefits of Phone Bans in Scho': 18 candidates, 3 matched
-[stock] 'Benefits of Phone Bans in Scho': best scores [9.0, 7.0, 6.0] (need 8)
-[stock] 'Benefits of Phone Bans in Scho': 24 candidates, 1 matched
-[main] story0: 3 video clip(s)
-[stock] 'Singri River Gets a New Lease ': best scores [6.0, 4.0, 4.0] (need 8)
-[stock] 'Singri River Gets a New Lease ': 24 candidates, 0 matched
-[stock] second try with broader searches: ['riverfront', 'Narsinghpur India', 'clean river', 'river bank']
-[stock] 'Singri River Gets a New Lease ': best scores [7.0, 7.0, 7.0] (need 6)
-[stock] 'Singri River Gets a New Lease ': 24 candidates, 4 matched
+[stock] 'Benefits of phone bans in scho': best scores [8.0, 7.0, 7.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 18 candidates, 1 matched
+[stock] 'Benefits of phone bans in scho': best scores [8.0, 7.0, 6.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 24 candidates, 1 matched
+[main] story0: 1 video clip(s)
+[stock] 'Singri River gets a new life': best scores [4.0, 3.0, 3.0] (need 8)
+[stock] 'Singri River gets a new life': 24 candidates, 0 matched
+[stock] second try with broader searches: ['flowing river', 'Narsinghpur India', 'riverbank landscape', 'clean river']
+[stock] 'Singri River gets a new life': best scores [6.0, 5.0, 4.0] (need 6)
+[stock] 'Singri River gets a new life': 24 candidates, 1 matched
+[main] story1: 3 AI illustration(s) added (no good stock footage)
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 11 stock photos used
-[main] hook ready (9.0 s): स्कूलों में कड़े फोन प्रतिबंध से अंकों में मामूली सुधार जुड़ा हो सकता है, जो एक या दो अतिरिक्त सप्ताह मिलने के बराबर है। जानिए पूरी ख़बर।
-[main] video ready, 171 seconds
-[music] mixed in piano_glow.mp3
+[main] 6 stock photos used
+[main] hook ready (8.4 s): स्कूलों में फोन प्रतिबंध से पढ़ने और गणित के अंक सुधर सकते हैं, जो एक या दो हफ्ते अतिरिक्त पढ़ाई जैसा है। जानिए पूरी ख़बर।
+[main] video ready, 164 seconds
+[music] mixed in piano_hope.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
