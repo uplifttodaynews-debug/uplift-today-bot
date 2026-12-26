@@ -4,27 +4,28 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[main] approved order: ['स्कूल में फोन पाबंदी से फायदा', 'मध्य प्रदेश में फिर जी उठी नदी', 'कुष्ठ पीड़ितों को मिला नया जीवन']
-[main] lead expanded 44 -> 304 words
-[main] story 1: shortened 342 -> 40 words
-[main] title (about the lead story): स्कूल में फोन पाबंदी से बच्चों की पढ़ाई में सुधार
+[main] approved order: ['स्कूलों में फोन बंद रखने का फायदा', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ रोग पीड़ितों के बने मसीहा']
+[main] lead expanded 48 -> 297 words
+[main] story 1: shortened 319 -> 36 words
+[main] title (about the lead story): स्कूल में फोन बंद रखने से बेहतर हुई पढ़ाई
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Benefits of Phone Bans in Scho': best scores [8.0, 8.0, 8.0] (need 8)
-[stock] 'Benefits of Phone Bans in Scho': 18 candidates, 3 matched
-[stock] 'Benefits of Phone Bans in Scho': best scores [8.0, 7.0, 7.0] (need 8)
-[stock] 'Benefits of Phone Bans in Scho': 24 candidates, 1 matched
-[main] story0: 3 video clip(s)
-[stock] 'River Comes Back to Life in Ma': best scores [5.0, 5.0, 4.0] (need 8)
-[stock] 'River Comes Back to Life in Ma': 24 candidates, 0 matched
-[stock] second try with broader searches: ['clean river', 'Madhya Pradesh', 'river landscape', 'rural river']
-[stock] 'River Comes Back to Life in Ma': best scores [7.0, 6.0, 6.0] (need 6)
-[stock] 'River Comes Back to Life in Ma': 24 candidates, 4 matched
+[stock] 'The benefits of keeping phones': best scores [8.0, 8.0, 7.0] (need 8)
+[stock] 'The benefits of keeping phones': 18 candidates, 2 matched
+[stock] 'The benefits of keeping phones': best scores [8.0, 7.0, 6.0] (need 8)
+[stock] 'The benefits of keeping phones': 24 candidates, 1 matched
+[main] story0: 2 video clip(s)
+[stock] 'Singri River receives a new li': best scores [4.0, 4.0, 4.0] (need 8)
+[stock] 'Singri River receives a new li': 24 candidates, 0 matched
+[stock] second try with broader searches: ['riverfront', 'Madhya Pradesh', 'clean river', 'river bank']
+[stock] 'Singri River receives a new li': best scores [6.0, 5.0, 5.0] (need 6)
+[stock] 'Singri River receives a new li': 24 candidates, 1 matched
+[main] story1: 3 AI illustration(s) added (no good stock footage)
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 11 stock photos used
-[main] hook ready (8.1 s): सख्त फोन बैन से अंकों में सुधार जुड़ा हो सकता है, जो एक या दो अतिरिक्त सप्ताह की पढ़ाई के बराबर है। जानिए पूरी ख़बर।
-[main] video ready, 157 seconds
-[music] mixed in piano_sunrise.mp3
+[main] 7 stock photos used
+[main] hook ready (8.1 s): स्कूलों में फोन बंद रखने से अंकों में सुधार जुड़ा हो सकता है, जो एक या दो सप्ताह की अतिरिक्त पढ़ाई जैसा है। जानिए पूरी ख़बर।
+[main] video ready, 150 seconds
+[music] mixed in piano_bright.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
