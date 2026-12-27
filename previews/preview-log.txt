@@ -4,28 +4,32 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[main] approved order: ['स्कूलों में फोन बंद रखने का फायदा', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ रोग पीड़ितों के बने मसीहा']
-[main] lead expanded 48 -> 297 words
-[main] story 1: shortened 319 -> 36 words
-[main] title (about the lead story): स्कूल में फोन बंद रखने से बेहतर हुई पढ़ाई
+[verify] story 0 flagged: The narration attributes statements to Ganesh Mehra that are not in the lead, and adds an unsupported future claim that the villagers will always keep the river clean.
+[main] 1 stories flagged - asking the writer to fix them...
+[main] approved order: ['स्कूल में फोन बंद, बेहतर पढ़ाई', 'सिंगरी नदी को मिला नया जीवन', 'अट्ठाईस सौ लोगों को नया सहारा']
+[main] lead expanded 40 -> 334 words
+[main] story 1: shortened 145 -> 41 words
+[main] title (about the lead story): स्कूल में फोन पर रोक से बच्चों की पढ़ाई में सुधार
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'The benefits of keeping phones': best scores [8.0, 8.0, 7.0] (need 8)
-[stock] 'The benefits of keeping phones': 18 candidates, 2 matched
-[stock] 'The benefits of keeping phones': best scores [8.0, 7.0, 6.0] (need 8)
-[stock] 'The benefits of keeping phones': 24 candidates, 1 matched
+[stock] 'Phones off in school, better l': best scores [8.0, 8.0, 7.0] (need 8)
+[stock] 'Phones off in school, better l': 18 candidates, 2 matched
+[stock] 'Phones off in school, better l': best scores [7.0, 7.0, 6.0] (need 8)
+[stock] 'Phones off in school, better l': 24 candidates, 0 matched
+[stock] second try with broader searches: ['smartphones', 'phone lock pouch', 'empty classroom', 'school hallway']
+[stock] 'Phones off in school, better l': best scores [7.0, 7.0, 7.0] (need 6)
+[stock] 'Phones off in school, better l': 24 candidates, 2 matched
 [main] story0: 2 video clip(s)
-[stock] 'Singri River receives a new li': best scores [4.0, 4.0, 4.0] (need 8)
-[stock] 'Singri River receives a new li': 24 candidates, 0 matched
-[stock] second try with broader searches: ['riverfront', 'Madhya Pradesh', 'clean river', 'river bank']
-[stock] 'Singri River receives a new li': best scores [6.0, 5.0, 5.0] (need 6)
-[stock] 'Singri River receives a new li': 24 candidates, 1 matched
-[main] story1: 3 AI illustration(s) added (no good stock footage)
+[stock] 'Singri River gets a new life': best scores [5.0, 4.0, 3.0] (need 8)
+[stock] 'Singri River gets a new life': 24 candidates, 0 matched
+[stock] second try with broader searches: ['clean river', 'riverfront', 'Narsinghpur India', 'riverbank']
+[stock] 'Singri River gets a new life': best scores [6.0, 6.0, 5.0] (need 6)
+[stock] 'Singri River gets a new life': 24 candidates, 2 matched
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 7 stock photos used
-[main] hook ready (8.1 s): स्कूलों में फोन बंद रखने से अंकों में सुधार जुड़ा हो सकता है, जो एक या दो सप्ताह की अतिरिक्त पढ़ाई जैसा है। जानिए पूरी ख़बर।
-[main] video ready, 150 seconds
-[music] mixed in piano_bright.mp3
+[main] 9 stock photos used
+[main] hook ready (8.4 s): स्कूलों में फोन बंद रखने से अंकों में सुधार जुड़ा हो सकता है, जो एक या दो अतिरिक्त सप्ताह की पढ़ाई जैसा है। जानिए पूरी ख़बर।
+[main] video ready, 163 seconds
+[music] mixed in piano_glow.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
