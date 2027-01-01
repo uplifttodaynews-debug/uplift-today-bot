@@ -4,31 +4,34 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[main] approved order: ['स्कूलों में फोन बैन से सुधार', 'ग्रामीणों ने ज़िंदा की सिंगरी नदी', 'कुष्ठ रोग पीड़ितों के मददगार आर शिवा']
-[main] lead expanded 42 -> 316 words
-[main] story 1: shortened 303 -> 39 words
-[main] title (about the lead story): स्कूलों में फोन बैन से बच्चों की पढ़ाई में सुधार
+[verify] story 0 flagged: The lead does not state that Ganesh Mehra is very happy or that he said it is now easy to walk along the river with family; in the source, he only speaks about how the river had declined.
+[verify] story 1 flagged: The narration claims that he gives out medicines and sewing machines on Saturdays in Chennai, but the source does not state that sewing machines are distributed on Saturdays (three tailoring machines were purchased in 1988, whereas Saturdays are for ulcer dressings, cash stipends, and bus fares).
+[main] 2 stories flagged - asking the writer to fix them...
+[main] approved order: ['स्कूलों में फ़ोन बैन का असर', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ पीड़ितों को नई ज़िंदगी']
+[main] lead expanded 55 -> 298 words
+[main] story 1: shortened 143 -> 39 words
+[main] story 2: shortened 154 -> 51 words
+[main] title (about the lead story): स्कूलों में फोन बैन से छात्रों की पढ़ाई में सुधार
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Improvement from phone bans in': best scores [8.0, 8.0, 7.0] (need 8)
-[stock] 'Improvement from phone bans in': 18 candidates, 2 matched
-[stock] 'Improvement from phone bans in': best scores [7.0, 6.0, 6.0] (need 8)
-[stock] 'Improvement from phone bans in': 23 candidates, 0 matched
-[stock] second try with broader searches: ['smartphone', 'phone pouch', 'empty classroom', 'school hallway']
-[stock] 'Improvement from phone bans in': best scores [7.0, 6.0, 6.0] (need 6)
-[stock] 'Improvement from phone bans in': 24 candidates, 2 matched
+[stock] 'Impact of Phone Bans in School': best scores [8.0, 8.0, 7.0] (need 8)
+[stock] 'Impact of Phone Bans in School': 18 candidates, 2 matched
+[stock] 'Impact of Phone Bans in School': best scores [7.0, 7.0, 7.0] (need 8)
+[stock] 'Impact of Phone Bans in School': 24 candidates, 0 matched
+[stock] second try with broader searches: ['smartphone', 'United States', 'empty classroom', 'school hallway']
+[stock] 'Impact of Phone Bans in School': best scores [7.0, 7.0, 6.0] (need 6)
+[stock] 'Impact of Phone Bans in School': 24 candidates, 2 matched
 [main] story0: 2 video clip(s)
-[stock] 'Villagers revived the Singri R': best scores [3.0, 2.0, 2.0] (need 8)
-[stock] 'Villagers revived the Singri R': 24 candidates, 0 matched
-[stock] second try with broader searches: ['clean river', 'Narsinghpur Madhya Pradesh', 'rural river landscape', 'flowing freshwater stream']
-[stock] 'Villagers revived the Singri R': best scores [4.0, 1.0, 1.0] (need 6)
-[stock] 'Villagers revived the Singri R': 11 candidates, 0 matched
-[main] story1: 3 AI illustration(s) added (no good stock footage)
+[stock] 'Singari River Gets a New Lease': best scores [5.0, 5.0, 5.0] (need 8)
+[stock] 'Singari River Gets a New Lease': 24 candidates, 0 matched
+[stock] second try with broader searches: ['riverfront', 'Madhya Pradesh', 'river restoration', 'rural riverbank']
+[stock] 'Singari River Gets a New Lease': best scores [6.0, 6.0, 5.0] (need 6)
+[stock] 'Singari River Gets a New Lease': 24 candidates, 2 matched
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 7 stock photos used
-[main] hook ready (8.7 s): स्कूलों में फोन पर सख्त प्रतिबंध से अंकों में मामूली सुधार जुड़ा हो सकता है। यह छोटा बदलाव उम्मीद जगाता है, जानिए पूरी ख़बर।
-[main] video ready, 158 seconds
-[music] mixed in piano_glow.mp3
+[main] 9 stock photos used
+[main] hook ready (7.4 s): अध्ययन के अनुसार स्कूलों में फोन पर सख्त नियम छात्रों के अंकों में मामूली सुधार से जुड़े हो सकते हैं। जानिए पूरी ख़बर।
+[main] video ready, 153 seconds
+[music] mixed in piano_hope.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
