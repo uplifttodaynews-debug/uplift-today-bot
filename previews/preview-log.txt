@@ -4,34 +4,29 @@
 [main] 3 candidate stories
 [writer] 3 leads after the family-safe filter
 [main] AI wrote 3 stories; fact-checking them...
-[verify] story 0 flagged: The lead does not state that Ganesh Mehra is very happy or that he said it is now easy to walk along the river with family; in the source, he only speaks about how the river had declined.
-[verify] story 1 flagged: The narration claims that he gives out medicines and sewing machines on Saturdays in Chennai, but the source does not state that sewing machines are distributed on Saturdays (three tailoring machines were purchased in 1988, whereas Saturdays are for ulcer dressings, cash stipends, and bus fares).
-[main] 2 stories flagged - asking the writer to fix them...
-[main] approved order: ['स्कूलों में फ़ोन बैन का असर', 'सिंगरी नदी को मिला नया जीवन', 'कुष्ठ पीड़ितों को नई ज़िंदगी']
-[main] lead expanded 55 -> 298 words
-[main] story 1: shortened 143 -> 39 words
-[main] story 2: shortened 154 -> 51 words
-[main] title (about the lead story): स्कूलों में फोन बैन से छात्रों की पढ़ाई में सुधार
+[verify] story 0 flagged: The narration claims that more than 1,500 people attended the Deepdan festival ('पंद्रह सौ से ज़्यादा लोग देखने पहुंचे'), but the source lead states there were between 1,000 and 1,500 people ('Between 1,000 and 1,500 people had come').
+[main] 1 stories flagged - asking the writer to fix them...
+[main] approved order: ['स्कूलों में फोन बैन से फायदा', 'सिंगरी नदी को मिला नया जीवन', 'मरीजों के मददगार बने आर शिव']
+[main] lead expanded 39 -> 281 words
+[main] story 1: shortened 129 -> 40 words
+[main] title (about the lead story): स्कूलों में फोन बैन से बच्चों की पढ़ाई में सुधार
 [main] 3 stories passed. Sources: Center for Education Policy Research, Harvard (via Reasons to be Cheerful, Chalkbeat), The Better India; The Logical Indian, The New Indian Express (via Airnews, Khanlist)
 [main] English captions ready
 [main] 269 earlier pictures/clips will not be reused
-[stock] 'Impact of Phone Bans in School': best scores [8.0, 8.0, 7.0] (need 8)
-[stock] 'Impact of Phone Bans in School': 18 candidates, 2 matched
-[stock] 'Impact of Phone Bans in School': best scores [7.0, 7.0, 7.0] (need 8)
-[stock] 'Impact of Phone Bans in School': 24 candidates, 0 matched
-[stock] second try with broader searches: ['smartphone', 'United States', 'empty classroom', 'school hallway']
-[stock] 'Impact of Phone Bans in School': best scores [7.0, 7.0, 6.0] (need 6)
-[stock] 'Impact of Phone Bans in School': 24 candidates, 2 matched
+[stock] 'Benefits of phone bans in scho': best scores [8.0, 8.0, 7.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 18 candidates, 2 matched
+[stock] 'Benefits of phone bans in scho': best scores [8.0, 7.0, 7.0] (need 8)
+[stock] 'Benefits of phone bans in scho': 24 candidates, 1 matched
 [main] story0: 2 video clip(s)
-[stock] 'Singari River Gets a New Lease': best scores [5.0, 5.0, 5.0] (need 8)
-[stock] 'Singari River Gets a New Lease': 24 candidates, 0 matched
-[stock] second try with broader searches: ['riverfront', 'Madhya Pradesh', 'river restoration', 'rural riverbank']
-[stock] 'Singari River Gets a New Lease': best scores [6.0, 6.0, 5.0] (need 6)
-[stock] 'Singari River Gets a New Lease': 24 candidates, 2 matched
+[stock] 'Singri River gets a new life': best scores [7.0, 3.0, 3.0] (need 8)
+[stock] 'Singri River gets a new life': 24 candidates, 0 matched
+[stock] second try with broader searches: ['riverfront', 'Narsinghpur India', 'clean river', 'river promenade']
+[stock] 'Singri River gets a new life': best scores [7.0, 6.0, 5.0] (need 6)
+[stock] 'Singri River gets a new life': 24 candidates, 2 matched
 [main] story2: 4 AI illustration(s) added (no good stock footage)
-[main] 9 stock photos used
-[main] hook ready (7.4 s): अध्ययन के अनुसार स्कूलों में फोन पर सख्त नियम छात्रों के अंकों में मामूली सुधार से जुड़े हो सकते हैं। जानिए पूरी ख़बर।
-[main] video ready, 153 seconds
-[music] mixed in piano_hope.mp3
+[main] 8 stock photos used
+[main] hook ready (8.2 s): क्या फोन पर रोक से बच्चों की पढ़ाई सुधर सकती है? सख्त प्रतिबंध अंकों में मामूली सुधार से जुड़े हो सकते हैं। जानिए पूरी ख़बर।
+[main] video ready, 146 seconds
+[music] mixed in piano_sunrise.mp3
 [main] PREVIEW saved in previews/ - nothing was uploaded to YouTube
 [main] HOLD: the finished video is kept for review - NOT uploaded to YouTube
